@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:02:07.362019+00:00",
+  "updated": "2026-12-07T16:05:17.350967+00:00",
   "venues": {
     "Metrograph": {
       "url": "https://metrograph.com/calendar/",
@@ -2373,6 +2373,9 @@
           "showtimes": [
             "7:00 PM"
           ],
+          "also_at": [
+            "Paris Theater"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
           "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
           "year": "2026",
@@ -3207,12 +3210,26 @@
       "url": "https://paristheaternyc.com",
       "events": [
         {
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "link": "https://www.paristheaternyc.com/film/the-further-mis-adventures-of-cliff-booth-paris",
+          "date_str": "Dec 08",
+          "showtimes": [
+            "10:25 PM"
+          ],
+          "also_at": [
+            "MoMA"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+          "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+          "year": "2026",
+          "first_seen": "2026-11-16"
+        },
+        {
           "title": "INK",
           "link": "https://www.paristheaternyc.com/film/INK-paris",
           "date_str": "Dec 08",
           "showtimes": [
-            "7:00 PM",
-            "4:00 PM"
+            "7:00 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/9vYyX7c8gZtxuqd6SiRukRb4gRd.jpg",
           "overview": "Invisible forces exert power over us in our sleep. A mercenary named Ink, on a literal nightmare mission, captures the spirit of 8-year-old Emma in the dream world. To save her, the dream-givers marshal all their resources, focusing on saving the soul of Emma's tragically broken father.",
@@ -3224,6 +3241,9 @@
           "title": "The Killer",
           "link": "https://www.paristheaternyc.com/film/the-killer-paris",
           "date_str": "Dec 12",
+          "showtimes": [
+            "10:15 AM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/e7Jvsry47JJQruuezjU2X1Z6J77.jpg",
           "overview": "After a fateful miss, an assassin battles his employers, and himself, on an international manhunt he insists isn't personal.",
           "year": "2023",
@@ -3234,6 +3254,9 @@
           "title": "Happy as Lazzaro",
           "link": "https://www.paristheaternyc.com/film/happy-as-lazzaro-paris",
           "date_str": "Dec 13",
+          "showtimes": [
+            "10:00 AM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/j4x1O6G0cbchHQwNsEZ0DntOJMJ.jpg",
           "overview": "Purehearted teen Lazzaro is content living as a sharecropper in rural Italy, but an unlikely friendship with the marquise’s son will change his world.",
           "year": "2018",
@@ -3244,6 +3267,9 @@
           "title": "Orlando",
           "link": "https://www.paristheaternyc.com/film/orlando-paris",
           "date_str": "Dec 19",
+          "showtimes": [
+            "11:00 AM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
           "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request.",
           "year": "1992",
@@ -3254,6 +3280,9 @@
           "title": "The Childhood of a Leader",
           "link": "https://www.paristheaternyc.com/film/the-childhood-of-a-leader-paris",
           "date_str": "Dec 20",
+          "showtimes": [
+            "10:30 AM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/xf1MGzVzEpoWrE5ztcBf7Mhu0Sz.jpg",
           "overview": "The chilling story of a young American boy living in France in 1918 whose father is working for the US government on the creation of the Treaty of Versailles. What he witnesses helps to mold his beliefs – and we witness the birth of a terrifying ego.",
           "year": "2016",
@@ -3264,6 +3293,9 @@
           "title": "Carol",
           "link": "https://www.paristheaternyc.com/film/carol-paris",
           "date_str": "Dec 22",
+          "showtimes": [
+            "7:00 PM"
+          ],
           "also_at": [
             "Metrograph"
           ],
@@ -3277,6 +3309,9 @@
           "title": "The Girl with the Dragon Tattoo",
           "link": "https://www.paristheaternyc.com/film/the-girl-with-the-dragon-tattoo-paris",
           "date_str": "Dec 23",
+          "showtimes": [
+            "6:45 PM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
           "overview": "Disgraced journalist Mikael Blomkvist investigates the disappearance of a weary patriarch's niece from 40 years ago. He is aided by the pierced, tattooed, punk computer hacker named Lisbeth Salander. As they work together in the investigation, Blomkvist and Salander uncover immense corruption beyond anything they have ever imagined.",
           "year": "2011",
@@ -3287,6 +3322,9 @@
           "title": "Beau Travail",
           "link": "https://www.paristheaternyc.com/film/beau-travail-paris",
           "date_str": "Dec 26",
+          "showtimes": [
+            "3:45 PM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/m3FaQ55Ywk0oUBDrBVarHOcXZw6.jpg",
           "overview": "Foreign Legion officer Galoup recalls his once glorious life, training troops in the Gulf of Djibouti. His existence there was happy, strict and regimented, until the arrival of a promising young recruit, Sentain, plants the seeds of jealousy in Galoup's mind.",
           "year": "2000",
@@ -3297,6 +3335,9 @@
           "title": "Metropolis",
           "link": "https://www.paristheaternyc.com/film/metropolis-paris",
           "date_str": "Dec 27",
+          "showtimes": [
+            "11:30 AM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
           "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
           "year": "1927",
@@ -3307,6 +3348,9 @@
           "title": "Mank",
           "link": "https://www.paristheaternyc.com/film/mank-paris",
           "date_str": "Dec 27",
+          "showtimes": [
+            "3:20 PM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/4yzTcAtvzyZLLto4z04xobUK9el.jpg",
           "overview": "1930s Hollywood is reevaluated through the eyes of scathing social critic and alcoholic screenwriter Herman J. Mankiewicz as he races to finish the screenplay of Citizen Kane.",
           "year": "2020",
@@ -3317,6 +3361,9 @@
           "title": "The Big Sleep (1946)",
           "link": "https://www.paristheaternyc.com/film/the-big-sleep-1946-paris",
           "date_str": "Dec 28",
+          "showtimes": [
+            "6:45 PM"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/lraHo9D8c0YWfxsKqT5P5sVqMKN.jpg",
           "overview": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, deception, and what might be love.",
           "year": "1946",
