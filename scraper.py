@@ -1703,6 +1703,59 @@ def scrape_moma():
     return events[:20]
 
 
+def _paris_norm_title(t):
+    t = re.sub(r'\s*\(\d{4}\)\s*$', '', t or '')
+    return re.sub(r'[^a-z0-9]+', '', t.lower())
+
+
+def _paris_vista_showtimes(events, max_date):
+    """Fill Paris Theater showtimes from /api/showtime-dates + /api/showtimes/by-date.
+    Matches sessions to events by normalized title. Uses the sessions on the
+    event's own date; if there are none, moves the event to its first
+    upcoming session date so the displayed date and times agree."""
+    base = 'https://www.paristheaternyc.com/api'
+    hdrs = {'User-Agent': HEADERS['User-Agent']}
+    today = datetime.now().strftime('%Y-%m-%d')
+    r = requests.get(f'{base}/showtime-dates', headers=hdrs, timeout=15)
+    r.raise_for_status()
+    dates = sorted({d for ds in r.json().get('datesByFilm', {}).values() for d in ds
+                    if today <= d <= max_date})
+
+    # norm title -> {YYYY-MM-DD: [ "7:00 PM", ... ]}
+    sessions = defaultdict(lambda: defaultdict(list))
+    for d in dates:
+        rr = requests.get(f'{base}/showtimes/by-date', params={'date': d}, headers=hdrs, timeout=15)
+        if not rr.ok:
+            continue
+        data = rr.json()
+        titles = {f['id']: ((f.get('title') or {}).get('text') or '')
+                  for f in (data.get('relatedData') or {}).get('films', [])}
+        for s in sorted(data.get('showtimes', []), key=lambda s: s['schedule']['startsAt']):
+            name = titles.get(s.get('filmId'), '')
+            starts = (s.get('schedule') or {}).get('startsAt', '')
+            if not name or len(starts) < 16:
+                continue
+            dt = datetime.fromisoformat(starts)
+            t = dt.strftime('%I:%M %p').lstrip('0')
+            day = sessions[_paris_norm_title(name)][dt.strftime('%Y-%m-%d')]
+            if t not in day:
+                day.append(t)
+
+    filled = 0
+    for e in events:
+        by_date = sessions.get(_paris_norm_title(e['title']))
+        if not by_date:
+            continue
+        d = e['date'].strftime('%Y-%m-%d') if e.get('date') else ''
+        if d not in by_date:
+            d = min(by_date)
+            e['date'] = parse_date_loose(d)
+            e['date_str'] = e['date'].strftime('%b %d') if e['date'] else e['date_str']
+        e['showtimes'] = list(by_date[d])
+        filled += 1
+    print(f"  [Paris/showtimes] {filled}/{len(events)} events matched to sessions", file=sys.stderr)
+
+
 def scrape_paris():
     """Paris Theater NYC — Strapi CMS API at cms.ntflxthtrs.com.
     Fetches structured film data with dates, slugs, and titles.
@@ -1800,6 +1853,15 @@ def scrape_paris():
                            showtimes=show_times if show_times else None)
             if e:
                 events.append(e)
+
+        # Authoritative showtimes from the site's own Vista-backed JSON API
+        # (the same endpoints the paristheaternyc.com schedule widget calls).
+        # CMS EventTime is only populated for special events and is often a
+        # template value, so prefer real per-date sessions when available.
+        try:
+            _paris_vista_showtimes(events, max_date)
+        except Exception as ex:
+            print(f"  [Paris/showtimes] {ex}", file=sys.stderr)
 
         # Enrich from homepage embedded data: slug → Time field
         try:
