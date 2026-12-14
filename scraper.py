@@ -642,7 +642,8 @@ def scrape_film_forum():
     seen_links = set()
     for a in soup.find_all('a', href=True):
         href = a.get('href', '')
-        if '/film/' in href or '/films/' in href:
+        if ('/film/' in href or '/films/' in href) and (
+                href.startswith('/') or 'filmforum.org' in href):
             title = a.get_text(separator=' ', strip=True)
             title = clean_title_for_display(title)
             link = f"https://filmforum.org{href}" if href.startswith('/') else href
@@ -656,16 +657,41 @@ def scrape_film_forum():
                 if raw_date and raw_date != 'Now Playing':
                     date_str = raw_date
                     date = parse_date_loose(date_str + f" {now.year}")
+                    if date and (now - date).days > 180:
+                        date = date.replace(year=date.year + 1)
+                    if date:
+                        date_str = date.strftime('%b %d')
                 elif raw_date == 'Now Playing':
                     date_str = 'Now Playing'
                 e = make_event('Film Forum', title, link, date=date, date_str=date_str)
                 if e:
                     events.append(e)
 
-    # For events with no date, try fetching the individual film page
-    _month_pat = (r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s*'
-                  r'((?:January|February|March|April|May|June|July|August|September|October|November|December)'
-                  r'\s+\d{1,2})')
+    # For events with no date, fetch the individual film page. Only the page's
+    # main content is trustworthy: every filmforum.org page also renders a
+    # site-wide "Upcoming Events" sidebar full of "Tuesday, December 15"-style
+    # dates for *other* films, which used to stamp every coming-soon film with
+    # the same date. Within the main content, prefer the explicit
+    # "Opens Friday, December 18" line, then a run range covering today
+    # ("Friday, December 11 – Thursday, December 24" -> Now Playing), then the
+    # earliest upcoming date.
+    _months = (r'(January|February|March|April|May|June|July|August|September|'
+               r'October|November|December)')
+    _wd = r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+'
+    _opens_pat = re.compile(r'Opens\s+' + _wd + _months + r'\s+(\d{1,2})\b', re.IGNORECASE)
+    _range_pat = re.compile(_wd + _months + r'\s+(\d{1,2})\s*[–—-]\s*' + _wd + _months + r'\s+(\d{1,2})\b',
+                            re.IGNORECASE)
+    _date_pat = re.compile(_wd + _months + r'\s+(\d{1,2})\b', re.IGNORECASE)
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+
+    def _ff_date(mon, day):
+        """Month/day -> datetime, rolling into next year for January dates
+        seen in December (and similar wraparounds)."""
+        dt = parse_date_loose(f"{mon.title()} {int(day)} {now.year}")
+        if dt and (today - dt).days > 180:
+            dt = dt.replace(year=dt.year + 1)
+        return dt
+
     for e in events:
         if e.get('date_str') or e.get('date'):
             continue
@@ -676,20 +702,39 @@ def scrape_film_forum():
         pr = fetch(link)
         if not pr:
             continue
-        page_text = pr.text
-        # Find all screening dates on the page
-        page_dates = re.findall(_month_pat, page_text, re.IGNORECASE)
-        if page_dates:
-            # Pick the earliest upcoming date
-            best = None
-            for pd_str in page_dates:
-                dt = parse_date_loose(pd_str.title() + f" {now.year}")
-                if dt and dt >= now.replace(hour=0, minute=0, second=0, microsecond=0):
-                    if best is None or dt < best[1]:
-                        best = (pd_str.title(), dt)
-            if best:
-                e['date_str'] = best[0]
-                e['date'] = best[1]
+        psoup = BeautifulSoup(pr.text, 'html.parser')
+        for side in psoup.select('aside, .sidebar-container, .upcoming-events'):
+            side.decompose()
+        main = psoup.select_one('main#content') or psoup.body or psoup
+        text = re.sub(r'\s+', ' ', main.get_text(' ', strip=True))
+
+        om = _opens_pat.search(text)
+        if om:
+            dt = _ff_date(om.group(1), om.group(2))
+            if dt and dt >= today:
+                e['date'], e['date_str'] = dt, dt.strftime('%b %d')
+                continue
+        now_playing = False
+        for rm in _range_pat.finditer(text):
+            start, end = _ff_date(rm.group(1), rm.group(2)), _ff_date(rm.group(3), rm.group(4))
+            if start and end and end < start:
+                end = end.replace(year=end.year + 1)
+            if start and end and start <= today <= end:
+                now_playing = True
+                break
+        if now_playing:
+            e['date_str'] = 'Now Playing'
+            continue
+        upcoming_dates = sorted(
+            dt for dt in (_ff_date(m.group(1), m.group(2)) for m in _date_pat.finditer(text))
+            if dt and dt >= today
+        )
+        if upcoming_dates:
+            e['date'] = upcoming_dates[0]
+            e['date_str'] = upcoming_dates[0].strftime('%b %d')
+        elif e.get('showtimes') or om:
+            # Opened already and still on the schedule.
+            e['date_str'] = 'Now Playing'
 
     # Extract showtimes from sidebar day-of-week tab structure
     link_times = {}
@@ -767,7 +812,7 @@ def scrape_film_forum():
             continue
         e['showtimes'] = list(by_date[dt])
         e['date'] = dt
-        e['date_str'] = dt.strftime('%B %-d')
+        e['date_str'] = dt.strftime('%b %d')
 
     # Special one-off screenings (Q&As, festival/series nights) aren't in the
     # sidebar day-of-week tabs. Their real date + time live in the detail-page
