@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:01:32.848791+00:00",
+  "updated": "2026-12-14T16:04:59.292963+00:00",
   "venues": {
     "Metrograph": {
       "url": "https://metrograph.com/calendar/",
@@ -1170,7 +1170,7 @@
         {
           "title": "L'INNOCENTE",
           "link": "https://filmforum.org/film/linnocente",
-          "date_str": "December 15",
+          "date_str": "Now Playing",
           "showtimes": [
             "12:20 PM",
             "3:00 PM",
@@ -1263,7 +1263,7 @@
         {
           "title": "THE OYSTER PRINCESS",
           "link": "https://filmforum.org/film/the-oyster-princess-silent-lubitsch",
-          "date_str": "December 14",
+          "date_str": "Dec 14",
           "showtimes": [
             "6:00 PM"
           ],
@@ -1276,7 +1276,7 @@
         {
           "title": "The Young Film Forum (YFF) Archive Dive: TONI ERDMANN",
           "link": "https://filmforum.org/film/toni-erdmann-yff-archive-dive",
-          "date_str": "December 15",
+          "date_str": "Dec 15",
           "showtimes": [
             "6:00 PM"
           ],
@@ -1285,7 +1285,7 @@
         {
           "title": "TO HOLD A MOUNTAIN",
           "link": "https://filmforum.org/film/to-hold-a-mountain",
-          "date_str": "December 16",
+          "date_str": "Dec 16",
           "showtimes": [
             "12:40 PM",
             "3:00 PM",
@@ -1300,7 +1300,7 @@
         {
           "title": "ACCIDENT",
           "link": "https://filmforum.org/film/accident-2026",
-          "date_str": "December 15",
+          "date_str": "Dec 18",
           "poster": "https://image.tmdb.org/t/p/w300/8CwreRof98cUJFJhQlqc5YVdZ7C.jpg",
           "overview": "A self-styled accident choreographer, the Brain is a professional hitman who kills his victims by trapping them in well crafted accidents that look like unfortunate mishaps. When the team's next assignment goes disastrously wrong, Brain begins to suspect that someone else has planned an ‘accident’ on them.",
           "year": "2009",
@@ -1310,7 +1310,7 @@
         {
           "title": "TROUBLE IN PARADISE",
           "link": "https://filmforum.org/film/trouble-in-paradise",
-          "date_str": "December 15",
+          "date_str": "Dec 25",
           "poster": "https://image.tmdb.org/t/p/w300/FBxuoLRD3Biyul14unT5m3PYNS.jpg",
           "overview": "Thief Gaston Monescu and pickpocket Lily are partners in crime and love. Working for perfume company executive Mariette Colet, the two crooks decide to combine their criminal talents to rob their employer. Under the alias of Monsieur Laval, Gaston uses his position as Mariette's personal secretary to become closer to her. However, he takes things too far when he actually falls in love with Mariette, and has to choose between her and Lily.",
           "year": "1932",
@@ -1320,36 +1320,7 @@
         {
           "title": "Jean-Pierre Melville's UN FLIC",
           "link": "https://filmforum.org/film/un-flic",
-          "date_str": "December 15",
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "REHEARSALS FOR A REVOLUTION",
-          "link": "https://filmforum.org/film/rehearsals-for-a-revolution",
-          "date_str": "December 15",
-          "poster": "https://image.tmdb.org/t/p/w300/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
-          "overview": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
-          "year": "2026",
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "THE RED HANGAR",
-          "link": "https://filmforum.org/film/the-red-hangar",
-          "date_str": "December 15",
-          "poster": "https://image.tmdb.org/t/p/w300/9s3ZMPt7IpxN7CvfqegDK5EWsUa.jpg",
-          "overview": "Chile, 1973. The military coup will force Jorge Silva, an Air Force captain, to face the unfolding horror. Inside a military base, he must choose between becoming part of the repression or helping those fighting to stay alive.",
-          "year": "2026",
-          "rating": 7.6,
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "IRON BOY",
-          "link": "https://filmforum.org/film/iron-boy",
-          "date_str": "December 15",
-          "poster": "https://image.tmdb.org/t/p/w300/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
-          "overview": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
-          "year": "2026",
-          "rating": 8.1,
+          "date_str": "Jan 01",
           "first_seen": "2026-12-14"
         }
       ]
