@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:01:34.636166+00:00",
+  "updated": "2026-12-21T16:03:43.480602+00:00",
   "venues": {
     "Metrograph": {
       "url": "https://metrograph.com/calendar/",
@@ -1057,6 +1057,10 @@
           "showtimes": [
             "12:45 PM"
           ],
+          "poster": "https://image.tmdb.org/t/p/w300/rFZcNS0fKr0RSM7U3a9UKZAaqNq.jpg",
+          "overview": "In the Swedish city of Lethe, people from different walks of life take part in a series of short, deadpan vignettes that rush past. Some are just seconds long, none longer than a couple of minutes. A young woman remembers a fantasy honeymoon with a rock guitarist. A man awakes from a dream about bomber planes. A businessman boasts about success while being robbed by a pickpocket, and so on. The absurdist collection is accompanied by Dixieland jazz and similar music.",
+          "year": "2007",
+          "rating": 7.1,
           "first_seen": "2026-12-21"
         },
         {
