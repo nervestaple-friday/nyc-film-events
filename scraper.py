@@ -2259,6 +2259,8 @@ def _clean_title_for_tmdb(title, strip_possessive=True):
     t = re.sub(r'\s+in\s+3-?D!?\s*$', '', t, flags=re.IGNORECASE)
     # Strip "PRESENTER PRESENTS" prefix (case-insensitive)
     t = re.sub(r'^.+?\s+[Pp][Rr][Ee][Ss][Ee][Nn][Tt][Ss]?:?\s+', '', t)
+    # Strip "CURATOR selects" prefix: "Wardell Milan selects Hereditary" → "Hereditary"
+    t = re.sub(r'^.+?\s+selects:?\s+', '', t, flags=re.IGNORECASE)
     # Strip "(35mm!)" and similar tags
     t = re.sub(r'\s*\((?:35mm|16mm|DCP|FREE)[^)]*\)\s*$', '', t, flags=re.IGNORECASE)
     # Strip bracketed print/format annotations anywhere in the bracket:
