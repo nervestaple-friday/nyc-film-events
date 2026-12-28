@@ -1,632 +1,9 @@
 {
-  "updated": "2026-12-21T16:03:43.480602+00:00",
+  "updated": "2026-12-28T16:01:26.636220+00:00",
   "venues": {
     "Metrograph": {
       "url": "https://metrograph.com/calendar/",
       "events": [
-        {
-          "title": "Poetry",
-          "link": "https://metrograph.com/film/9999003669-poetry/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "3:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/5RS3zovYbHdpZqLqyEOr24qWKwf.jpg",
-          "overview": "A South Korean woman in her sixties enrolls in a poetry class as she grapples with her faltering memory and her grandson's appalling wrongdoing.",
-          "year": "2010",
-          "rating": 7.6,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "The Sacrifice",
-          "link": "https://metrograph.com/film/9999003679-the-sacrifice/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "4:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/v7nEBG4ulpGol1QKC5EHnLomFa.jpg",
-          "overview": "Alexander, a journalist, philosopher and retired actor, celebrates a birthday with friends and family when it is announced that nuclear war has begun.",
-          "year": "1986",
-          "rating": 7.7,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "The Day She Returns",
-          "link": "https://metrograph.com/film/9999005144-the-day-she-returns/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "6:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/jd0yZjGapIykrzkXVUkB3kAMYvI.jpg",
-          "overview": "​Having stepped back from acting after marriage and a subsequent divorce, actress Bae Jeongsu returns to the profession with a role in an independent film. As the film’s release approaches, she takes part in a series of press interviews, only to discover later, when asked to revisit those moments in her acting class, that she cannot clearly recall what was said.",
-          "year": "2026",
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Salò, or the 120 Days of Sodom",
-          "link": "https://metrograph.com/film/9999000023-salo-or-the-120-days-of-sodom/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "7:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg",
-          "overview": "Four corrupted fascist libertines round up 9 teenage boys and girls and subject them to 120 days of sadistic physical, mental and sexual torture.",
-          "year": "1976",
-          "rating": 6.3,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Wolf's Hole",
-          "link": "https://metrograph.com/film/9999005137-wolfs-hole/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "8:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/1GfaK7FUqgc90peUBH4uSWIVCAr.jpg",
-          "overview": "Eleven disparate adolescents, gathered for a skiing camp at an isolated winter resort, find themselves preyed upon and set against one another by their three mysterious instructors.",
-          "year": "1987",
-          "rating": 6.6,
-          "first_seen": "2026-11-23"
-        },
-        {
-          "title": "Chronovisor",
-          "link": "https://metrograph.com/film/9999005130-chronovisor/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "9:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
-          "overview": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks. An academic-noir, armchair mystery in the lineage of Jorge Luis Borges and Umberto Eco.",
-          "year": "2026",
-          "first_seen": "2026-11-23"
-        },
-        {
-          "title": "Suspiria [4K DCP]",
-          "link": "https://metrograph.com/film/9999004419-suspiria-4k-dcp/",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "9:50 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/f4EJQrq5bKCqJK6I5moST9kur2p.jpg",
-          "overview": "An American newcomer to a prestigious German ballet academy comes to realize that the school is a front for something sinister amid a series of grisly murders.",
-          "year": "1977",
-          "rating": 7.4,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "A Separation",
-          "link": "https://metrograph.com/film/9999002406-a-separation/",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "3:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/xQadpnoLokxzN3hRpCPbBGpxsiz.jpg",
-          "overview": "A married couple are faced with a difficult decision - to improve the life of their child by moving to another country or to stay in Iran and look after a deteriorating parent who has Alzheimer's disease.",
-          "year": "2011",
-          "rating": 7.9,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Taxi Driver",
-          "link": "https://metrograph.com/film/9999000036-taxi-driver/",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "3:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
-          "overview": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
-          "year": "1976",
-          "rating": 8.1,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Still Life + Train-Trains #2: A Bypass",
-          "link": "https://metrograph.com/film/9999005126-still-life-train-trains-2-a-bypass/",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "6:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/WxGIgw13bKHXFbMhJqBc8Sk2TY.jpg",
-          "overview": "A council case worker looks for the relatives of those found dead and alone.",
-          "year": "2013",
-          "rating": 7.5,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Stalker",
-          "link": "https://metrograph.com/film/9999001012-stalker/",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "9:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
-          "overview": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
-          "year": "1979",
-          "rating": 8.1,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "It Follows",
-          "link": "https://metrograph.com/film/9999005117-it-follows/",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "10:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/iwnQ1JH1wdWrGYkgWySptJ5284A.jpg",
-          "overview": "A young woman is followed by an unknown supernatural force after a sexual encounter.",
-          "year": "2015",
-          "rating": 6.6,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Scarface",
-          "link": "https://metrograph.com/film/9999000203-scarface-35mm/",
-          "date_str": "Dec 23",
-          "showtimes": [
-            "2:30 PM"
-          ],
-          "also_at": [
-            "Film at Lincoln Center"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
-          "overview": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall.",
-          "year": "1983",
-          "rating": 8.2,
-          "first_seen": "2026-11-23"
-        },
-        {
-          "title": "Once Upon A Time In The West",
-          "link": "https://metrograph.com/film/9999001482-once-upon-a-time-in-the-west/",
-          "date_str": "Dec 23",
-          "showtimes": [
-            "2:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
-          "overview": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
-          "year": "1968",
-          "rating": 8.3,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Panelstory, or How a Housing Development Is Born",
-          "link": "https://metrograph.com/film/9999005135-panelstory-or-how-a-housing-development-is-born/",
-          "date_str": "Dec 23",
-          "showtimes": [
-            "5:40 PM"
-          ],
-          "first_seen": "2026-11-23"
-        },
-        {
-          "title": "Death to Smoochy",
-          "link": "https://metrograph.com/film/9999003044-death-to-smoochy/",
-          "date_str": "Dec 23",
-          "showtimes": [
-            "7:40 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/wrwwuNLITsA5N5cVnA3ftvHFqHj.jpg",
-          "overview": "Tells the story of Rainbow Randolph, the corrupt, costumed star of a popular children's TV show, who is fired over a bribery scandal and replaced by squeaky-clean Smoochy, a puffy fuchsia rhinoceros. As Smoochy catapults to fame - scoring hit ratings and the affections of a network executive - Randolph makes the unsuspecting rhino the target of his numerous outrageous attempts to exact revenge and reclaim his status as America's sweetheart.",
-          "year": "2002",
-          "rating": 5.9,
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "Lost Highway",
-          "link": "https://metrograph.com/film/9999001208-lost-highway/",
-          "date_str": "Dec 23",
-          "showtimes": [
-            "9:50 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/5POhfNeFPIi4VUNwCTaK85sh98r.jpg",
-          "overview": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
-          "year": "1997",
-          "rating": 7.6,
-          "first_seen": "2026-10-19"
-        },
-        {
-          "title": "Beauty and the Beast",
-          "link": "https://metrograph.com/film/9999005149-beauty-and-the-beast/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "11:00 AM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
-          "overview": "A live-action adaptation of Disney's version of the classic tale of a cursed prince and a beautiful young woman who helps him break the spell.",
-          "year": "2017",
-          "rating": 7.0,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Land Before Time",
-          "link": "https://metrograph.com/film/9999000637-the-land-before-time/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "11:15 AM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/7phV1ETZnQrLsEeuk4hNeceEl25.jpg",
-          "overview": "An orphaned brontosaurus named Littlefoot sets off in search of the legendary Great Valley. A land of lush vegetation where the dinosaurs can thrive and live in peace. Along the way he meets four other young dinosaurs, each one a different species, and they encounter several obstacles as they learn to work together in order to survive.",
-          "year": "1988",
-          "rating": 7.2,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Thin Man",
-          "link": "https://metrograph.com/film/9999002248-the-thin-man/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "1:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/6cL89ok9t8xEKboOjOVga2W66jj.jpg",
-          "overview": "Former detective Nick Charles has retired from police work, preferring a life of cocktails, parties, and relaxation with his wealthy wife, Nora. Their holiday is interrupted when the daughter of Nick’s former client asks for help finding her missing father, eccentric inventor Clyde Wynant. When Wynant’s body is discovered, Nick is drawn back into the investigation, with Nora eagerly joining him. As the couple questions Wynant’s family, friends, and business associates, a tangled web of greed, deception, and murder begins to unravel.",
-          "year": "1934",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Gold Rush",
-          "link": "https://metrograph.com/film/9999004627-the-gold-rush/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "1:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/eQRFo1qwRREYwj47Yoe1PisgOle.jpg",
-          "overview": "A gold prospector in Alaska struggles to survive the elements and win the heart of a dance hall girl.",
-          "year": "1925",
-          "rating": 8.0,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Rex: A Dinosaur's Story",
-          "link": "https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "3:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/iyFmhYlioe3PDZjSKWtcIhu5R02.jpg",
-          "overview": "Captain New Eyes travels back in time and feeds dinosaurs his Brain Grain cereal, which makes them intelligent and non-violent. They agree to go to the \"Middle Future\" in order to grant the wishes of children in New York City. They are to meet Dr. Bleeb of the Museum of Natural History, but get sidetracked with their new children friends and run into the Captain's evil brother, Professor Screweyes.",
-          "year": "1993",
-          "rating": 6.1,
-          "first_seen": "2026-11-23"
-        },
-        {
-          "title": "Hail Mary",
-          "link": "https://metrograph.com/film/9999005148-hail-mary-preceded-by-the-book-of-mary/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "3:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-          "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-          "year": "2026",
-          "rating": 8.6,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Black Narcissus",
-          "link": "https://metrograph.com/film/9999002347-black-narcissus/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "5:10 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/jSbFWWbkUq5N5ikewJHNATcWnxS.jpg",
-          "overview": "A group of Anglican nuns, led by Sister Clodagh, are sent to a mountain in the Himalayas. The climate in the region is hostile and the nuns are housed in an odd old palace. They work to establish a school and a hospital, but slowly their focus shifts. Sister Ruth falls for a government worker, Mr. Dean, and begins to question her vow of celibacy. As Sister Ruth obsesses over Mr. Dean, Sister Clodagh becomes immersed in her own memories of love.",
-          "year": "1947",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Umbrellas of Cherbourg",
-          "link": "https://metrograph.com/film/9999000606-the-umbrellas-of-cherbourg/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "5:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/tAgTf64XKK5ir7w5C7dnB53jWWG.jpg",
-          "overview": "This simple romantic tragedy begins in 1957. Guy Foucher, a 20-year-old French auto mechanic, has fallen in love with 17-year-old Geneviève Emery, an employee in her widowed mother's chic but financially embattled umbrella shop. On the evening before Guy is to leave for a two-year tour of combat in Algeria, he and Geneviève make love. She becomes pregnant and must choose between waiting for Guy's return or accepting an offer of marriage from a wealthy diamond merchant.",
-          "year": "1964",
-          "rating": 7.4,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Carol",
-          "link": "https://metrograph.com/film/9999000056-carol-35mm/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "7:15 PM"
-          ],
-          "also_at": [
-            "Paris Theater"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
-          "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
-          "year": "2015",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "A Tale of Winter",
-          "link": "https://metrograph.com/film/9999002457-a-tale-of-winter/",
-          "date_str": "Dec 24",
-          "showtimes": [
-            "7:20 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/q9e0DoJj1NFvIyFX005JyfA52RL.jpg",
-          "overview": "Felicie and Charles have a whirlwind holiday romance. Due to a mix-up on addresses they lose contact, and five years later at Christmas-time Felicie is living with her mother in a cold Paris with a daughter as a reminder of that long-ago summer. For male companionship she oscillates between hairdresser Maxence and the intellectual Loic, but seems unable to commit to either as the memory of Charles and what might have been hangs over everything.",
-          "year": "1992",
-          "rating": 7.0,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Muppet Christmas Carol",
-          "link": "https://metrograph.com/film/9999001223-the-muppet-christmas-carol/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "11:00 AM"
-          ],
-          "also_at": [
-            "IFC Center",
-            "Syndicated BK"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-          "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
-          "year": "1992",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Rex: A Dinosaur's Story [Easy Reader Version]",
-          "link": "https://metrograph.com/film/9999005157-rex-a-dinosaurs-story-easy-reader-version/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "12:30 PM"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "My Neighbor Totoro",
-          "link": "https://metrograph.com/film/9999000143-my-neighbor-totoro/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "12:50 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
-          "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
-          "year": "1988",
-          "rating": 8.1,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Imitation of Life",
-          "link": "https://metrograph.com/film/9999000223-imitation-of-life/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "2:40 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/xt3cUn7lsjpaGuB279A4v8zAYRn.jpg",
-          "overview": "In 1940s New York, a white widow who dreams of being on Broadway has a chance encounter with a black single mother, who becomes her maid.",
-          "year": "1959",
-          "rating": 7.4,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Metropolitan",
-          "link": "https://metrograph.com/film/9999004611-metropolitan/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "5:10 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/852ZwTRj9tRxkGOT0Pu0Ep8yimk.jpg",
-          "overview": "A radical student is adopted by a group of young New Yorkers, serves as a catalyst to alter his and their lives. Gathering in a Manhattan apartment, the group of friends meet to discuss social mobility, Fourier's socialism and play bridge in their cocoon of upper-class society - until they are joined by a man with a critical view of their way of life.",
-          "year": "1990",
-          "rating": 6.9,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Thief",
-          "link": "https://metrograph.com/film/9999000974-thief/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "9:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/bpjRGwfYJ71bU0hNhLIz7g3t6Oy.jpg",
-          "overview": "Frank is an expert professional safecracker, specialized in high-profile diamond heists. He plans to use his ill-gotten income to retire from crime and build a nice life for himself complete with a home, wife and kids. To accelerate the process, he signs on with a top gangster for a big score.",
-          "year": "1981",
-          "rating": 7.2,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Eyes Wide Shut",
-          "link": "https://metrograph.com/film/9999000045-eyes-wide-shut/",
-          "date_str": "Dec 25",
-          "showtimes": [
-            "9:50 PM"
-          ],
-          "also_at": [
-            "Museum of the Moving Image"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
-          "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
-          "year": "1999",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Fantasia",
-          "link": "https://metrograph.com/film/9999004578-fantasia/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "11:00 AM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/5m9njnidjR0syG2gpVPVgcEMB2X.jpg",
-          "overview": "Walt Disney's timeless masterpiece is an extravaganza of sight and sound! See the music come to life, hear the pictures burst into song and experience the excitement that is Fantasia over and over again.",
-          "year": "1940",
-          "rating": 7.3,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Tree of Life",
-          "link": "https://metrograph.com/film/9999005154-the-tree-of-life/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "1:35 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg",
-          "overview": "The impressionistic story of a Texas family in the 1950s. The film follows the life journey of the eldest son, Jack, through the innocence of childhood to his disillusioned adult years as he tries to reconcile a complicated relationship with his father. Jack finds himself a lost soul in the modern world, seeking answers to the origins and meaning of life while questioning the existence of faith.",
-          "year": "2011",
-          "rating": 6.7,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Train",
-          "link": "https://metrograph.com/film/9999005155-the-train/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "1:40 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/bzgPLB7efMohled42PIn6CcOTnO.jpg",
-          "overview": "As the Allied forces approach Paris in August 1944, German Colonel Von Waldheim is desperate to take all of France's greatest paintings to Germany. He manages to secure a train to transport the valuable art works even as the chaos of retreat descends upon them. The French resistance however wants to stop them from stealing their national treasures but have received orders from London that they are not to be destroyed. The station master, Labiche, is tasked with scheduling the train and making it all happen smoothly but he is also part of a dwindling group of resistance fighters tasked with preventing the theft. He and others stage an elaborate ruse to keep the train from ever leaving French territory.",
-          "year": "1964",
-          "rating": 7.6,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Ikiru",
-          "link": "https://metrograph.com/film/9999000381-ikiru/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "4:20 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
-          "overview": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades. Learning he has cancer, he starts to look for the meaning of his life.",
-          "year": "1952",
-          "rating": 8.3,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Grandmaster [Extended Hong Kong Cut]",
-          "link": "https://metrograph.com/film/9999001260-the-grandmaster-extended-hong-kong-cut/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "7:10 PM"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Boogie Nights",
-          "link": "https://metrograph.com/film/9999001236-boogie-nights/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "9:50 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
-          "overview": "In 1977, an idealistic porn producer and his promising protege try to catch up with the end of an era before their never-ending party collides with cold, hard reality.",
-          "year": "1997",
-          "rating": 7.6,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Millennium Mambo",
-          "link": "https://metrograph.com/film/9999001804-millennium-mambo/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "10:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/wSc6tOp1yoAFbZqxG5XVGHcFvRN.jpg",
-          "overview": "Vicky recalls her romances with her exes Hao Hao and Jack in the neon-lit clubs of Taipei.",
-          "year": "2001",
-          "rating": 7.0,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "The Hudsucker Proxy",
-          "link": "https://metrograph.com/film/9999001225-the-hudsucker-proxy/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "12:50 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/bp5Kg9iT9oSXsECgDkNJVqvIrxX.jpg",
-          "overview": "A naive business graduate is installed as president of a manufacturing company as part of a stock scam.",
-          "year": "1994",
-          "rating": 7.1,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "A Tale of the Wind",
-          "link": "https://metrograph.com/film/9999005151-a-tale-of-the-wind/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "1:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/qASzOVtIGk2VDG0I4mTbKXDJXmV.jpg",
-          "overview": "It is an autobiographical fiction starring Ivens as an old man who has spent his life trying to \"tame the wind and harness the sea\" by capturing them on film.",
-          "year": "1989",
-          "rating": 6.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Saraband",
-          "link": "https://metrograph.com/film/9999005156-saraband/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "3:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/8Lt35scCMOh3HhnG81Ndc6dhazA.jpg",
-          "overview": "Reuniting the characters of Johan and Marianne three decades after \"Scenes from a Marriage,\" \"Saraband\" follows Marianne’s visit to her reclusive ex-husband, where she finds him locked in a destructive conflict with his troubled son Henrik and Henrik’s musically gifted daughter Karin. Told as an intimate chamber drama, the film explores love, resentment, forgiveness, and the inescapable pull of family bonds.",
-          "year": "2003",
-          "rating": 7.1,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Under The Skin",
-          "link": "https://metrograph.com/film/9999003246-under-the-skin/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "5:25 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/55wmcXJIDYITr7JDijJTdvwSaAv.jpg",
-          "overview": "A seductive stranger prowls the streets of Glasgow in search of prey: unsuspecting men who fall under her spell.",
-          "year": "2014",
-          "rating": 6.1,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Climax",
-          "link": "https://metrograph.com/film/9999001814-climax/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "7:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/47IXH2iEWwX0F7vIyGXaKQ0psBG.jpg",
-          "overview": "When a dance troupe is lured to an empty school, a bowl of drug-laced sangria causes their jubilant rehearsal to descend into a dark and explosive nightmare as they try to survive the night—and find who's responsible—before it's too late.",
-          "year": "2018",
-          "rating": 7.0,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Phantom Thread",
-          "link": "https://metrograph.com/film/9999001750-phantom-thread-35mm/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "9:50 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
-          "overview": "In 1950s London, a renowned dressmaker's meticulous lifestyle begins drastically changing as his relationship with his young muse intensifies.",
-          "year": "2017",
-          "rating": 7.3,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Sorcerer",
-          "link": "https://metrograph.com/film/9999000862-sorcerer/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "10:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/2b7oexm173SF1FSEq0DdgxZZNRH.jpg",
-          "overview": "Four men from different countries flee to an impoverished South American village, Povernir, to hide from their pasts. When an oil well explodes, chaos and barbarism roam the streets. Desperate to leave, they agree to risk their lives to transport several crates of nitroglycerin across treacherous jungle terrain.",
-          "year": "1977",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
         {
           "title": "The Lost World",
           "link": "https://metrograph.com/film/9999000639-the-lost-world/",
@@ -638,6 +15,19 @@
           "overview": "The first film adaptation of Sir Arthur Conan Doyle's classic novel about a land where prehistoric creatures still roam.",
           "year": "1925",
           "rating": 6.7,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Carol",
+          "link": "https://metrograph.com/film/9999000605-carol-dcp/",
+          "date_str": "Dec 28",
+          "showtimes": [
+            "12:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
+          "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
+          "year": "2015",
+          "rating": 7.5,
           "first_seen": "2026-12-07"
         },
         {
@@ -667,6 +57,19 @@
           "first_seen": "2026-12-07"
         },
         {
+          "title": "The Tree of Life",
+          "link": "https://metrograph.com/film/9999005154-the-tree-of-life/",
+          "date_str": "Dec 28",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg",
+          "overview": "The impressionistic story of a Texas family in the 1950s. The film follows the life journey of the eldest son, Jack, through the innocence of childhood to his disillusioned adult years as he tries to reconcile a complicated relationship with his father. Jack finds himself a lost soul in the modern world, seeking answers to the origins and meaning of life while questioning the existence of faith.",
+          "year": "2011",
+          "rating": 6.7,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "Die Hard",
           "link": "https://metrograph.com/film/9999000607-die-hard-35mm/",
           "date_str": "Dec 28",
@@ -690,6 +93,32 @@
           "overview": "Impoverished priest Harihar Ray, dreaming of a better life for himself and his family, leaves his rural Bengal village in search of work. Alone, his wife, Sarbojaya, looks after her rebellious daughter, Durga, and her young son, Apu, as well as Harihar's elderly aunt Indir. The children enjoy the small pleasures of their difficult life, while their parents suffer the daily indignities heaped upon them.",
           "year": "1955",
           "rating": 7.8,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Metropolitan",
+          "link": "https://metrograph.com/film/9999004611-metropolitan/",
+          "date_str": "Dec 28",
+          "showtimes": [
+            "9:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/852ZwTRj9tRxkGOT0Pu0Ep8yimk.jpg",
+          "overview": "A radical student is adopted by a group of young New Yorkers, serves as a catalyst to alter his and their lives. Gathering in a Manhattan apartment, the group of friends meet to discuss social mobility, Fourier's socialism and play bridge in their cocoon of upper-class society - until they are joined by a man with a critical view of their way of life.",
+          "year": "1990",
+          "rating": 6.9,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Thief",
+          "link": "https://metrograph.com/film/9999000974-thief/",
+          "date_str": "Dec 28",
+          "showtimes": [
+            "9:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/bpjRGwfYJ71bU0hNhLIz7g3t6Oy.jpg",
+          "overview": "Frank is an expert professional safecracker, specialized in high-profile diamond heists. He plans to use his ill-gotten income to retire from crime and build a nice life for himself complete with a home, wife and kids. To accelerate the process, he signs on with a top gangster for a big score.",
+          "year": "1981",
+          "rating": 7.2,
           "first_seen": "2026-12-07"
         },
         {
@@ -719,6 +148,58 @@
           "first_seen": "2026-12-07"
         },
         {
+          "title": "Phantom Thread",
+          "link": "https://metrograph.com/film/9999001750-phantom-thread-35mm/",
+          "date_str": "Dec 29",
+          "showtimes": [
+            "4:10 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
+          "overview": "In 1950s London, a renowned dressmaker's meticulous lifestyle begins drastically changing as his relationship with his young muse intensifies.",
+          "year": "2017",
+          "rating": 7.3,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Saraband",
+          "link": "https://metrograph.com/film/9999005156-saraband/",
+          "date_str": "Dec 29",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/8Lt35scCMOh3HhnG81Ndc6dhazA.jpg",
+          "overview": "Reuniting the characters of Johan and Marianne three decades after \"Scenes from a Marriage,\" \"Saraband\" follows Marianne’s visit to her reclusive ex-husband, where she finds him locked in a destructive conflict with his troubled son Henrik and Henrik’s musically gifted daughter Karin. Told as an intimate chamber drama, the film explores love, resentment, forgiveness, and the inescapable pull of family bonds.",
+          "year": "2003",
+          "rating": 7.1,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Ikiru",
+          "link": "https://metrograph.com/film/9999000381-ikiru/",
+          "date_str": "Dec 29",
+          "showtimes": [
+            "6:50 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+          "overview": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades. Learning he has cancer, he starts to look for the meaning of his life.",
+          "year": "1952",
+          "rating": 8.3,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Train",
+          "link": "https://metrograph.com/film/9999005155-the-train/",
+          "date_str": "Dec 29",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/bzgPLB7efMohled42PIn6CcOTnO.jpg",
+          "overview": "As the Allied forces approach Paris in August 1944, German Colonel Von Waldheim is desperate to take all of France's greatest paintings to Germany. He manages to secure a train to transport the valuable art works even as the chaos of retreat descends upon them. The French resistance however wants to stop them from stealing their national treasures but have received orders from London that they are not to be destroyed. The station master, Labiche, is tasked with scheduling the train and making it all happen smoothly but he is also part of a dwindling group of resistance fighters tasked with preventing the theft. He and others stage an elaborate ruse to keep the train from ever leaving French territory.",
+          "year": "1964",
+          "rating": 7.6,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "Die Hard With A Vengeance",
           "link": "https://metrograph.com/film/9999000254-die-hard-with-a-vengeance/",
           "date_str": "Dec 29",
@@ -743,6 +224,19 @@
           "year": "2013",
           "rating": 6.9,
           "first_seen": "2026-12-14"
+        },
+        {
+          "title": "My Neighbor Totoro",
+          "link": "https://metrograph.com/film/9999000143-my-neighbor-totoro/",
+          "date_str": "Dec 30",
+          "showtimes": [
+            "11:00 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+          "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
+          "year": "1988",
+          "rating": 8.1,
+          "first_seen": "2026-12-07"
         },
         {
           "title": "Il Posto",
@@ -771,6 +265,19 @@
           "first_seen": "2026-12-14"
         },
         {
+          "title": "Eyes Wide Shut",
+          "link": "https://metrograph.com/film/9999000045-eyes-wide-shut/",
+          "date_str": "Dec 30",
+          "showtimes": [
+            "3:40 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+          "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
+          "year": "1999",
+          "rating": 7.5,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "Parasite",
           "link": "https://metrograph.com/film/9999005163-parasite/",
           "date_str": "Dec 30",
@@ -782,6 +289,84 @@
           "year": "2019",
           "rating": 8.5,
           "first_seen": "2026-12-14"
+        },
+        {
+          "title": "Stalker",
+          "link": "https://metrograph.com/film/9999001012-stalker/",
+          "date_str": "Dec 30",
+          "showtimes": [
+            "9:10 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
+          "overview": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
+          "year": "1979",
+          "rating": 8.1,
+          "first_seen": "2026-11-16"
+        },
+        {
+          "title": "Boogie Nights",
+          "link": "https://metrograph.com/film/9999001236-boogie-nights/",
+          "date_str": "Dec 30",
+          "showtimes": [
+            "9:15 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
+          "overview": "In 1977, an idealistic porn producer and his promising protege try to catch up with the end of an era before their never-ending party collides with cold, hard reality.",
+          "year": "1997",
+          "rating": 7.6,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Fantasia",
+          "link": "https://metrograph.com/film/9999004578-fantasia/",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "11:00 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/5m9njnidjR0syG2gpVPVgcEMB2X.jpg",
+          "overview": "Walt Disney's timeless masterpiece is an extravaganza of sight and sound! See the music come to life, hear the pictures burst into song and experience the excitement that is Fantasia over and over again.",
+          "year": "1940",
+          "rating": 7.3,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Gold Rush",
+          "link": "https://metrograph.com/film/9999004627-the-gold-rush/",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "11:30 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/eQRFo1qwRREYwj47Yoe1PisgOle.jpg",
+          "overview": "A gold prospector in Alaska struggles to survive the elements and win the heart of a dance hall girl.",
+          "year": "1925",
+          "rating": 8.0,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Sacrifice",
+          "link": "https://metrograph.com/film/9999003679-the-sacrifice/",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "1:35 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/v7nEBG4ulpGol1QKC5EHnLomFa.jpg",
+          "overview": "Alexander, a journalist, philosopher and retired actor, celebrates a birthday with friends and family when it is announced that nuclear war has begun.",
+          "year": "1986",
+          "rating": 7.7,
+          "first_seen": "2026-11-16"
+        },
+        {
+          "title": "The Hudsucker Proxy",
+          "link": "https://metrograph.com/film/9999001225-the-hudsucker-proxy/",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/bp5Kg9iT9oSXsECgDkNJVqvIrxX.jpg",
+          "overview": "A naive business graduate is installed as president of a manufacturing company as part of a stock scam.",
+          "year": "1994",
+          "rating": 7.1,
+          "first_seen": "2026-12-07"
         },
         {
           "title": "From Russia with Love",
@@ -797,6 +382,32 @@
           "first_seen": "2026-12-07"
         },
         {
+          "title": "Under The Skin",
+          "link": "https://metrograph.com/film/9999003246-under-the-skin/",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "7:10 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/55wmcXJIDYITr7JDijJTdvwSaAv.jpg",
+          "overview": "A seductive stranger prowls the streets of Glasgow in search of prey: unsuspecting men who fall under her spell.",
+          "year": "2014",
+          "rating": 6.1,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Millennium Mambo",
+          "link": "https://metrograph.com/film/9999001804-millennium-mambo/",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "9:40 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/wSc6tOp1yoAFbZqxG5XVGHcFvRN.jpg",
+          "overview": "Vicky recalls her romances with her exes Hao Hao and Jack in the neon-lit clubs of Taipei.",
+          "year": "2001",
+          "rating": 7.0,
+          "first_seen": "2026-11-16"
+        },
+        {
           "title": "Tabu: A Story of the South Seas",
           "link": "https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/",
           "date_str": "Jan 01",
@@ -808,6 +419,15 @@
           "year": "1931",
           "rating": 7.2,
           "first_seen": "2026-12-14"
+        },
+        {
+          "title": "The Grandmaster [Extended Hong Kong Cut]",
+          "link": "https://metrograph.com/film/9999001260-the-grandmaster-extended-hong-kong-cut/",
+          "date_str": "Jan 01",
+          "showtimes": [
+            "3:50 PM"
+          ],
+          "first_seen": "2026-12-07"
         },
         {
           "title": "Assault on Precinct 13",
@@ -823,6 +443,45 @@
           "first_seen": "2026-12-14"
         },
         {
+          "title": "Imitation of Life",
+          "link": "https://metrograph.com/film/9999000223-imitation-of-life/",
+          "date_str": "Jan 01",
+          "showtimes": [
+            "7:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/xt3cUn7lsjpaGuB279A4v8zAYRn.jpg",
+          "overview": "In 1940s New York, a white widow who dreams of being on Broadway has a chance encounter with a black single mother, who becomes her maid.",
+          "year": "1959",
+          "rating": 7.4,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Land Before Time",
+          "link": "https://metrograph.com/film/9999000637-the-land-before-time/",
+          "date_str": "Jan 02",
+          "showtimes": [
+            "11:00 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/7phV1ETZnQrLsEeuk4hNeceEl25.jpg",
+          "overview": "An orphaned brontosaurus named Littlefoot sets off in search of the legendary Great Valley. A land of lush vegetation where the dinosaurs can thrive and live in peace. Along the way he meets four other young dinosaurs, each one a different species, and they encounter several obstacles as they learn to work together in order to survive.",
+          "year": "1988",
+          "rating": 7.2,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Climax",
+          "link": "https://metrograph.com/film/9999001814-climax/",
+          "date_str": "Jan 02",
+          "showtimes": [
+            "6:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/47IXH2iEWwX0F7vIyGXaKQ0psBG.jpg",
+          "overview": "When a dance troupe is lured to an empty school, a bowl of drug-laced sangria causes their jubilant rehearsal to descend into a dark and explosive nightmare as they try to survive the night—and find who's responsible—before it's too late.",
+          "year": "2018",
+          "rating": 7.0,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "Blade Runner: The Final Cut",
           "link": "https://metrograph.com/film/9999000718-blade-runner-the-final-cut/",
           "date_str": "Jan 02",
@@ -834,6 +493,32 @@
           "year": "1982",
           "rating": 7.9,
           "first_seen": "2026-10-05"
+        },
+        {
+          "title": "A Tale of Winter",
+          "link": "https://metrograph.com/film/9999002457-a-tale-of-winter/",
+          "date_str": "Jan 03",
+          "showtimes": [
+            "1:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/q9e0DoJj1NFvIyFX005JyfA52RL.jpg",
+          "overview": "Felicie and Charles have a whirlwind holiday romance. Due to a mix-up on addresses they lose contact, and five years later at Christmas-time Felicie is living with her mother in a cold Paris with a daughter as a reminder of that long-ago summer. For male companionship she oscillates between hairdresser Maxence and the intellectual Loic, but seems unable to commit to either as the memory of Charles and what might have been hangs over everything.",
+          "year": "1992",
+          "rating": 7.0,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Black Narcissus",
+          "link": "https://metrograph.com/film/9999002347-black-narcissus/",
+          "date_str": "Jan 03",
+          "showtimes": [
+            "3:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/jSbFWWbkUq5N5ikewJHNATcWnxS.jpg",
+          "overview": "A group of Anglican nuns, led by Sister Clodagh, are sent to a mountain in the Himalayas. The climate in the region is hostile and the nuns are housed in an odd old palace. They work to establish a school and a hospital, but slowly their focus shifts. Sister Ruth falls for a government worker, Mr. Dean, and begins to question her vow of celibacy. As Sister Ruth obsesses over Mr. Dean, Sister Clodagh becomes immersed in her own memories of love.",
+          "year": "1947",
+          "rating": 7.5,
+          "first_seen": "2026-12-07"
         },
         {
           "title": "Moolaadé",
@@ -860,6 +545,182 @@
           "year": "1982",
           "rating": 7.7,
           "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Day He Arrives",
+          "link": "https://metrograph.com/film/9999005152-the-day-he-arrives/",
+          "date_str": "Jan 04",
+          "showtimes": [
+            "2:10 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/nYgTNFSFKJMDQF4mq9vt3ieJ7eQ.jpg",
+          "overview": "A film director who no longer makes films arrives in Seoul to meet a close friend. When the friend doesn't show up, he wanders the city aimlessly for three days, grabbing drinks and meeting women, with each day playing out like a version of the last.",
+          "year": "2011",
+          "rating": 6.9,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Day She Returns",
+          "link": "https://metrograph.com/film/9999005144-the-day-she-returns/",
+          "date_str": "Jan 04",
+          "showtimes": [
+            "4:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/jd0yZjGapIykrzkXVUkB3kAMYvI.jpg",
+          "overview": "​Having stepped back from acting after marriage and a subsequent divorce, actress Bae Jeongsu returns to the profession with a role in an independent film. As the film’s release approaches, she takes part in a series of press interviews, only to discover later, when asked to revisit those moments in her acting class, that she cannot clearly recall what was said.",
+          "year": "2026",
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "7 Women",
+          "link": "https://metrograph.com/film/9999005139-7-women/",
+          "date_str": "Jan 04",
+          "showtimes": [
+            "5:50 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/cD4SUHUBDpJgFc63UjANsy1cPhl.jpg",
+          "overview": "In a mission in China in 1935, a group of women are preyed on by Mongolian bandits, led by Warlord chief Tunga Khan.",
+          "year": "1965",
+          "rating": 6.5,
+          "first_seen": "2026-11-23"
+        },
+        {
+          "title": "Rex: A Dinosaur's Story",
+          "link": "https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/",
+          "date_str": "Jan 04",
+          "showtimes": [
+            "7:40 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/iyFmhYlioe3PDZjSKWtcIhu5R02.jpg",
+          "overview": "Captain New Eyes travels back in time and feeds dinosaurs his Brain Grain cereal, which makes them intelligent and non-violent. They agree to go to the \"Middle Future\" in order to grant the wishes of children in New York City. They are to meet Dr. Bleeb of the Museum of Natural History, but get sidetracked with their new children friends and run into the Captain's evil brother, Professor Screweyes.",
+          "year": "1993",
+          "rating": 6.1,
+          "first_seen": "2026-11-23"
+        },
+        {
+          "title": "Chronovisor",
+          "link": "https://metrograph.com/film/9999005130-chronovisor/",
+          "date_str": "Jan 04",
+          "showtimes": [
+            "10:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+          "overview": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks. An academic-noir, armchair mystery in the lineage of Jorge Luis Borges and Umberto Eco.",
+          "year": "2026",
+          "first_seen": "2026-11-23"
+        },
+        {
+          "title": "The Umbrellas of Cherbourg",
+          "link": "https://metrograph.com/film/9999000606-the-umbrellas-of-cherbourg/",
+          "date_str": "Jan 05",
+          "showtimes": [
+            "2:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/tAgTf64XKK5ir7w5C7dnB53jWWG.jpg",
+          "overview": "This simple romantic tragedy begins in 1957. Guy Foucher, a 20-year-old French auto mechanic, has fallen in love with 17-year-old Geneviève Emery, an employee in her widowed mother's chic but financially embattled umbrella shop. On the evening before Guy is to leave for a two-year tour of combat in Algeria, he and Geneviève make love. She becomes pregnant and must choose between waiting for Guy's return or accepting an offer of marriage from a wealthy diamond merchant.",
+          "year": "1964",
+          "rating": 7.4,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "The Housemaid",
+          "link": "https://metrograph.com/film/9999003128-the-housemaid/",
+          "date_str": "Jan 05",
+          "showtimes": [
+            "4:10 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
+          "overview": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
+          "year": "2025",
+          "rating": 7.3,
+          "first_seen": "2026-10-19"
+        },
+        {
+          "title": "Remake",
+          "link": "https://metrograph.com/film/9999005123-remake/",
+          "date_str": "Jan 05",
+          "showtimes": [
+            "6:35 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/pUbzcFBGNi47c2j9UrFc1p36HXT.jpg",
+          "overview": "This film follows father Ahmed and son Tarik Karaga during WWII and the Siege of Sarajevo.",
+          "year": "2003",
+          "rating": 6.8,
+          "first_seen": "2026-11-16"
+        },
+        {
+          "title": "Nocturama",
+          "link": "https://metrograph.com/film/9999000995-nocturama/",
+          "date_str": "Jan 05",
+          "showtimes": [
+            "9:15 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/FmvJz40TIqDEPnlM7XzmjcSqWo.jpg",
+          "overview": "Some young folks, tired of the society they're living in, plan a bomb attack over Paris before taking shelter for a night in a shopping center.",
+          "year": "2016",
+          "rating": 6.4,
+          "first_seen": "2026-11-23"
+        },
+        {
+          "title": "Taxi Driver",
+          "link": "https://metrograph.com/film/9999000036-taxi-driver/",
+          "date_str": "Jan 05",
+          "showtimes": [
+            "9:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+          "overview": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
+          "year": "1976",
+          "rating": 8.1,
+          "first_seen": "2026-11-16"
+        },
+        {
+          "title": "Once Upon A Time In The West",
+          "link": "https://metrograph.com/film/9999001482-once-upon-a-time-in-the-west/",
+          "date_str": "Jan 06",
+          "showtimes": [
+            "1:15 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+          "overview": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
+          "year": "1968",
+          "rating": 8.3,
+          "first_seen": "2026-11-16"
+        },
+        {
+          "title": "Gertrud",
+          "link": "https://metrograph.com/film/9999005150-gertrud/",
+          "date_str": "Jan 06",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/kHjqxHcJlwd5fL8G6pDuLfOCaPW.jpg",
+          "overview": "Hopeless romantic Gertrud inhabits a turn-of-the-century milieu of artists and musicians, where she pursues an idealized notion of love that will always elude her. She abandons her distinguished husband and embraces an affair with a young concert pianist, who falls short of her desire for lasting affection. When an old lover returns to her life, fresh disappointments follow, and Gertrud must try to come to terms with reality.",
+          "year": "1964",
+          "rating": 7.3,
+          "first_seen": "2026-12-07"
+        },
+        {
+          "title": "Calamity",
+          "link": "https://metrograph.com/film/9999005129-calamity/",
+          "date_str": "Jan 06",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/trAkC9cpGWB6Vr5Lmrs47Ts8zif.jpg",
+          "overview": "1863, a convoy in the American West, Martha Jane needs to learn how to take care of horses to drive the family wagon. Except she ends up wearing pants and cutting her hair. The scandal that its stark character provokes will force to face all the dangers in a gigantic and wild world where everything is possible.",
+          "year": "2020",
+          "rating": 7.2,
+          "first_seen": "2026-11-23"
+        },
+        {
+          "title": "Tainted Horseplay",
+          "link": "https://metrograph.com/film/9999005142-tainted-horseplay/",
+          "date_str": "Jan 06",
+          "showtimes": [
+            "9:15 PM"
+          ],
+          "first_seen": "2026-11-23"
         },
         {
           "title": "Marie Antoinette",
@@ -893,10 +754,6 @@
           "date_str": "Jan 08",
           "showtimes": [
             "7:10 PM"
-          ],
-          "also_at": [
-            "Film at Lincoln Center",
-            "BAM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/nwSYtZNc42WaqOzkMpSuZ4NElJr.jpg",
           "overview": "For generations, village youths are stolen from their families and delivered as sacrifice to a mythical beast that dwells beneath a great palace. Theo, haunted by the loss of his love in an earlier sacrifice, sets off on a harrowing quest to the labyrinth to kill the evil bull-god.",
@@ -1140,6 +997,261 @@
           "year": "2001",
           "rating": 6.2,
           "first_seen": "2026-12-21"
+        },
+        {
+          "title": "Mind Game",
+          "link": "https://metrograph.com/film/9999001363-mind-game/",
+          "date_str": "Jan 10",
+          "showtimes": [
+            "9:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/e5mV1iVcjg7nkpJrskQOnFCR4H9.jpg",
+          "overview": "Nishi is a loser who has a crush on his childhood girlfriend. After an encounter with the Japanese mafia, he journeys to heaven and back, and ends up trapped in an even more unlikely place.",
+          "year": "2004",
+          "rating": 7.5,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "The Godfather",
+          "link": "https://metrograph.com/film/9999003349-the-godfather/",
+          "date_str": "Jan 15",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+          "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+          "year": "1972",
+          "rating": 8.7,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Viridiana",
+          "link": "https://metrograph.com/film/9999002348-viridiana/",
+          "date_str": "Jan 15",
+          "showtimes": [
+            "4:15 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/mYPuSx5JwL8AdTwS1iQW4Un1cYP.jpg",
+          "overview": "Viridiana is preparing to start her life as a nun when she is sent, somewhat unwillingly, to visit her aging uncle, Don Jaime. He supports her; but the two have met only once. Jaime thinks Viridiana resembles his dead wife. Viridiana has secretly despised this man all her life and finds her worst fears proven when Jaime grows determined to seduce his pure niece. Viridiana becomes undone as her uncle upends the plans she had made to join the convent.",
+          "year": "1962",
+          "rating": 7.7,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Vive L'Amour",
+          "link": "https://metrograph.com/film/9999002623-vive-lamour/",
+          "date_str": "Jan 15",
+          "showtimes": [
+            "8:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/uiVAPBx9D2Gb9ZGejvxMhRboaYz.jpg",
+          "overview": "Three lonely young denizens of Taipei unknowingly share an apartment: May, a real estate agent who uses it for her sexual affairs; Ah-jung, her current lover; and Hsiao-kang, who's stolen the key and uses the apartment as a retreat.",
+          "year": "1995",
+          "rating": 7.2,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Raise the Red Lantern",
+          "link": "https://metrograph.com/film/9999004742-raise-the-red-lantern/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "11:00 AM"
+          ],
+          "also_at": [
+            "Film Forum"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/j6MGZpg55cTqlHHwahBtzI2qQg1.jpg",
+          "overview": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
+          "year": "1991",
+          "rating": 8.1,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "1900 [Part 1]",
+          "link": "https://metrograph.com/film/9999005178-1900-part-1/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "11:30 AM"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "1900 [Part 2]",
+          "link": "https://metrograph.com/film/9999005179-1900-part-2/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "3:00 PM"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "ACE presents The History of Concrete",
+          "link": "https://metrograph.com/film/9999005180-ace-presents-the-history-of-concrete/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "3:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+          "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
+          "year": "2026",
+          "rating": 6.8,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Downtown 81",
+          "link": "https://metrograph.com/film/9999003936-downtown-81-35mm/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/yKcmbdeD885M5kI2QhXqHxSpVd4.jpg",
+          "overview": "The film is a day in the life of a young artist, Jean-Michel Basquiat, who needs to raise money to reclaim the apartment from which he has been evicted. He wanders the downtown streets carrying a painting he hopes to sell, encountering friends, whose lives (and performances) we peek into.",
+          "year": "2001",
+          "rating": 6.7,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Wolf's Hole",
+          "link": "https://metrograph.com/film/9999005137-wolfs-hole/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "8:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/1GfaK7FUqgc90peUBH4uSWIVCAr.jpg",
+          "overview": "Eleven disparate adolescents, gathered for a skiing camp at an isolated winter resort, find themselves preyed upon and set against one another by their three mysterious instructors.",
+          "year": "1987",
+          "rating": 6.6,
+          "first_seen": "2026-11-23"
+        },
+        {
+          "title": "Wild at Heart [4K DCP]",
+          "link": "https://metrograph.com/film/9999001280-wild-at-heart-4k-dcp/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "11:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/uLUFI5sJIfWrBUWB2Y1dEuyvvVy.jpg",
+          "overview": "Young lovers Sailor and Lula hit the road to start a new life together away from the wrath of Lula’s deranged, disapproving mother, who has hired a team of hitmen to cut the lovers’ surreal honeymoon short.",
+          "year": "1990",
+          "rating": 7.0,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "The King And The Mockingbird",
+          "link": "https://metrograph.com/film/9999001439-the-king-and-the-mockingbird/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "11:10 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/yDbfVUrb9b0Dkm1TptWtzkujXBk.jpg",
+          "overview": "A young shepherdess and a chimneysweep plan to get married and escape the clutches of a tyrannical king in love with her, assisted by the guile of a cheeky mockingbird, the king's archenemy.",
+          "year": "1980",
+          "rating": 7.8,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Elena",
+          "link": "https://metrograph.com/film/9999005181-elena/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/pdSxysKTeE6oTYhtVBF08Nwj2Ir.jpg",
+          "overview": "After suffering a heart attack, a wealthy elderly Russian man plans to will most of his estate to his estranged daughter. However, his wife has other plans.",
+          "year": "2011",
+          "rating": 7.2,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Written on the Wind",
+          "link": "https://metrograph.com/film/9999002279-written-on-the-wind/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/paeBU70fHsFAOooWM5V35q562f2.jpg",
+          "overview": "Mitch Wayne is a geologist working for the Hadleys, an oil-rich Texas family. While the patriarch, Jasper, works hard to establish the family business, his irresponsible son, Kyle, is an alcoholic playboy, and his daughter, Marylee, is the town tramp. Mitch harbors a secret love for Kyle's unsatisfied wife, Lucy -- a fact that leaves him exposed when the jealous Marylee accuses him of murder.",
+          "year": "1956",
+          "rating": 7.0,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Loveless",
+          "link": "https://metrograph.com/film/9999005182-loveless/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "3:15 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/oBUsLGZoGuLKMuHj19mjG9iCDoq.jpg",
+          "overview": "Zhenya and Boris are going through a vicious divorce marked by resentment, frustration and recriminations. Already embarking on new lives, each with a new partner, they are impatient to start again, to turn the page – even if it means threatening to abandon their 12-year-old son Alyosha. Until, after witnessing one of their fights, Alyosha disappears.",
+          "year": "2017",
+          "rating": 7.3,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Paul Grimstad Presents Pink Floyd: The Wall",
+          "link": "https://metrograph.com/film/9999005183-paul-grimstad-presents-pink-floyd-the-wall/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "3:15 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/aElHyIdF5jmctFGhlhhaPFsbBJC.jpg",
+          "overview": "A troubled rock star descends into madness in the midst of his physical and social isolation from everyone.",
+          "year": "1982",
+          "rating": 8.0,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "The Damned",
+          "link": "https://metrograph.com/film/9999000109-the-damned/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "5:40 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/ncrB07xLfGzbw10JE1vjQ7gQIT8.jpg",
+          "overview": "In the early days of Nazi Germany, a powerful noble family must adjust to life under the new dictatorship regime.",
+          "year": "1969",
+          "rating": 7.3,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "The Banishment",
+          "link": "https://metrograph.com/film/9999005184-the-banishment/",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "5:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/hD5Dg3VztZbvk2aqQsHh1e5jUP4.jpg",
+          "overview": "While vacationing in the countryside at his childhood home, a woman suddenly reveals to her husband that she is expecting a child – but not his.",
+          "year": "2008",
+          "rating": 7.1,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Ran",
+          "link": "https://metrograph.com/film/9999003781-ran/",
+          "date_str": "Jan 18",
+          "showtimes": [
+            "6:35 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/dGgiXMWDcS5aJTBEFu7bmaQPNox.jpg",
+          "overview": "Shakespeare's King Lear is reimagined as a singular historical epic set in sixteenth-century Japan where an aging warlord divides his kingdom between his three sons.",
+          "year": "1985",
+          "rating": 8.0,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Basic",
+          "link": "https://metrograph.com/film/9999005176-basic/",
+          "date_str": "Jan 18",
+          "showtimes": [
+            "7:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/jtyF4NF9fQlyGP8cgU1mK3DLUTB.jpg",
+          "overview": "When a hurricane hits a US Army base on the edge of the Panama Canal, an elite covert operations team of US Army Rangers recruits are on a routine jungle training exercise that goes horribly awry. Only two recruits are rescued, one of which is badly injured, but both have different accounts regarding the fate of their leader, legendary and ruthless Army Ranger Drill Sergeant Nathan West, and the rest of their platoon. Tom Hardy, an ex-army Ranger turned maverick DEA agent is brought in to solve the mystery and uncover what really happened out there.",
+          "year": "2003",
+          "rating": 6.5,
+          "first_seen": "2026-12-28"
         }
       ]
     },
@@ -1147,14 +1259,48 @@
       "url": "https://filmforum.org/films",
       "events": [
         {
+          "title": "TROUBLE IN PARADISE",
+          "link": "https://filmforum.org/film/trouble-in-paradise",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "12:20 PM",
+            "2:20 PM",
+            "4:30 PM",
+            "8:20 PM",
+            "1:00 PM",
+            "3:10 PM",
+            "5:20 PM",
+            "7:30 PM",
+            "8:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/FBxuoLRD3Biyul14unT5m3PYNS.jpg",
+          "overview": "Thief Gaston Monescu and pickpocket Lily are partners in crime and love. Working for perfume company executive Mariette Colet, the two crooks decide to combine their criminal talents to rob their employer. Under the alias of Monsieur Laval, Gaston uses his position as Mariette's personal secretary to become closer to her. However, he takes things too far when he actually falls in love with Mariette, and has to choose between her and Lily.",
+          "year": "1932",
+          "rating": 7.4,
+          "first_seen": "2026-12-14"
+        },
+        {
+          "title": "ACCIDENT",
+          "link": "https://filmforum.org/film/accident-2026",
+          "date_str": "Now Playing",
+          "showtimes": [
+            "3:10 PM",
+            "8:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/8CwreRof98cUJFJhQlqc5YVdZ7C.jpg",
+          "overview": "A self-styled accident choreographer, the Brain is a professional hitman who kills his victims by trapping them in well crafted accidents that look like unfortunate mishaps. When the team's next assignment goes disastrously wrong, Brain begins to suspect that someone else has planned an ‘accident’ on them.",
+          "year": "2009",
+          "rating": 6.7,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "TO HOLD A MOUNTAIN",
           "link": "https://filmforum.org/film/to-hold-a-mountain",
           "date_str": "Now Playing",
           "showtimes": [
-            "12:40 PM",
-            "3:00 PM",
-            "5:30 PM",
-            "7:50 PM"
+            "12:50 PM",
+            "5:40 PM",
+            "1:15 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
           "overview": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
@@ -1162,24 +1308,12 @@
           "first_seen": "2026-12-07"
         },
         {
-          "title": "L'INNOCENTE",
-          "link": "https://filmforum.org/film/linnocente",
-          "date_str": "Now Playing",
-          "showtimes": [
-            "5:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/4nQ7hBCfr8mS0NAzDj0dg5Atq1t.jpg",
-          "overview": "Sylvie, a nearly sixty-year-old woman, has fallen in love with Michel, a thug she marries in prison. The couple dream of starting again with a clean slate by opening a flower shop. But Sylvie’s son Abel, convinced that Michel will fall into a life of crime, disapproves of this relationship.",
-          "year": "2022",
-          "rating": 6.7,
-          "first_seen": "2026-11-16"
-        },
-        {
           "title": "THE FRIEND'S HOUSE IS HERE",
           "link": "https://filmforum.org/film/the-friends-house-is-here",
           "date_str": "Now Playing",
           "showtimes": [
-            "3:30 PM"
+            "2:40 PM",
+            "8:40 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/zo4rofwJQqdQPrjzA3bA4UVXCIK.jpg",
           "overview": "In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly but far removed from familiar portrayals of Iran, directors Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
@@ -1193,7 +1327,10 @@
           "showtimes": [
             "12:15 PM",
             "4:00 PM",
-            "7:45 PM"
+            "7:45 PM",
+            "11:50 AM",
+            "3:40 PM",
+            "7:30 PM"
           ],
           "also_at": [
             "Film at Lincoln Center",
@@ -1210,8 +1347,11 @@
           "link": "https://filmforum.org/film/fatherland",
           "date_str": "Now Playing",
           "showtimes": [
-            "1:30 PM",
-            "8:30 PM"
+            "12:40 PM",
+            "4:50 PM",
+            "6:45 PM",
+            "3:35 PM",
+            "5:50 PM"
           ],
           "also_at": [
             "Film at Lincoln Center"
@@ -1223,33 +1363,91 @@
           "first_seen": "2026-10-05"
         },
         {
-          "title": "MADAME DUBARRY",
-          "link": "https://filmforum.org/film/madame-dubarry-silent-lubitsch",
-          "date_str": "Dec 21",
+          "title": "THE DOLL",
+          "link": "https://filmforum.org/film/the-doll-silent-lubitsch",
+          "date_str": "Dec 28",
           "showtimes": [
-            "6:00 PM"
+            "6:30 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/cRyZz3Rz3WfyGaSRnaxnrGBBafT.jpg",
-          "overview": "The story of Madame DuBarry, the mistress of Louis XV of France, and her loves in the time of the French revolution.",
+          "poster": "https://image.tmdb.org/t/p/w300/iJjxE2VjjSKmfvBmQFRDFkZFTRL.jpg",
+          "overview": "The misadventures of an effete young man who must get married in order to inherit a fortune. He opts to purchase a remarkably lifelike doll and marry it instead, not realizing that the doll is actually the dollmaker’s flesh-and-blood daughter in disguise.",
           "year": "1919",
-          "rating": 6.5,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "TROUBLE IN PARADISE",
-          "link": "https://filmforum.org/film/trouble-in-paradise",
-          "date_str": "Dec 31",
-          "poster": "https://image.tmdb.org/t/p/w300/FBxuoLRD3Biyul14unT5m3PYNS.jpg",
-          "overview": "Thief Gaston Monescu and pickpocket Lily are partners in crime and love. Working for perfume company executive Mariette Colet, the two crooks decide to combine their criminal talents to rob their employer. Under the alias of Monsieur Laval, Gaston uses his position as Mariette's personal secretary to become closer to her. However, he takes things too far when he actually falls in love with Mariette, and has to choose between her and Lily.",
-          "year": "1932",
           "rating": 7.4,
-          "first_seen": "2026-12-14"
+          "first_seen": "2026-12-28"
         },
         {
-          "title": "Jean-Pierre Melville's UN FLIC",
+          "title": "SO THIS IS PARIS",
+          "link": "https://filmforum.org/film/so-this-is-paris-silent-lubitsch",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/bVcYRrzmA95SIlPVd1RGGrd17XA.jpg",
+          "overview": "Paul and Suzanne Giraud are happily married and living in a quiet neighborhood. When Suzanne notices that their new neighbors are expressive dancers in revealing outfits, she demands Paul speak to them about their lack of morality. Paul discovers that the woman is Georgette Lalle, an old flame.",
+          "year": "1926",
+          "rating": 6.5,
+          "first_seen": "2026-11-16"
+        },
+        {
+          "title": "UN FLIC",
           "link": "https://filmforum.org/film/un-flic",
           "date_str": "Jan 01",
-          "first_seen": "2026-12-14"
+          "showtimes": [
+            "12:20 PM",
+            "2:30 PM",
+            "4:40 PM",
+            "6:50 PM",
+            "9:00 PM",
+            "1:00 PM",
+            "3:10 PM",
+            "5:20 PM",
+            "7:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/gICgcF0VuxW13XeHeeUEKlAkyOE.jpg",
+          "overview": "A Parisian police chief has an affair, but unbeknownst to him, the boyfriend of the woman he’s having an affair with is a bank robber planning a heist.",
+          "year": "1972",
+          "rating": 6.6,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "RAISE THE RED LANTERN",
+          "link": "https://filmforum.org/film/raise-the-red-lantern",
+          "date_str": "Jan 01",
+          "showtimes": [
+            "12:30 PM",
+            "3:10 PM",
+            "7:50 PM"
+          ],
+          "also_at": [
+            "Metrograph"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/j6MGZpg55cTqlHHwahBtzI2qQg1.jpg",
+          "overview": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
+          "year": "1991",
+          "rating": 7.9,
+          "first_seen": "2026-10-19"
+        },
+        {
+          "title": "THE GENERAL",
+          "link": "https://filmforum.org/film/the-general-ffjr-2027",
+          "date_str": "Jan 03",
+          "showtimes": [
+            "11:00 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/4NmV1Wei4LxT2lpjViCAScgCZLq.jpg",
+          "overview": "During America’s Civil War, Union spies steal engineer Johnnie Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle.",
+          "year": "1926",
+          "rating": 7.9,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "FILIPIÑANA",
+          "link": "https://filmforum.org/film/filipinana",
+          "date_str": "Jan 04",
+          "poster": "https://image.tmdb.org/t/p/w300/d9bovHgEC90yTgqLsoarQWnh6JW.jpg",
+          "overview": "A film about a girl drawn to a golf course.",
+          "year": "2020",
+          "first_seen": "2026-10-05"
         },
         {
           "title": "REHEARSALS FOR A REVOLUTION",
@@ -1259,6 +1457,16 @@
           "overview": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
           "year": "2026",
           "first_seen": "2026-12-14"
+        },
+        {
+          "title": "THE RED HANGAR",
+          "link": "https://filmforum.org/film/the-red-hangar",
+          "date_str": "Jan 15",
+          "poster": "https://image.tmdb.org/t/p/w300/9s3ZMPt7IpxN7CvfqegDK5EWsUa.jpg",
+          "overview": "Chile, 1973. The military coup will force Jorge Silva, an Air Force captain, to face the unfolding horror. Inside a military base, he must choose between becoming part of the repression or helping those fighting to stay alive.",
+          "year": "2026",
+          "rating": 7.6,
+          "first_seen": "2026-12-14"
         }
       ]
     },
@@ -1266,14 +1474,32 @@
       "url": "https://www.ifccenter.com/",
       "events": [
         {
+          "title": "Coward",
+          "link": "https://www.ifccenter.com/films/coward",
+          "date_str": "Dec 28",
+          "showtimes": [
+            "10:35 AM",
+            "12:50 PM",
+            "3:45 PM",
+            "6:40 PM",
+            "9:35 PM",
+            "9:20 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
+          "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+          "year": "2026",
+          "rating": 7.5,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "The Devils",
           "link": "https://www.ifccenter.com/films/the-devils",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
             "2:10 PM",
             "7:10 PM",
-            "9:50 PM",
-            "9:35 PM"
+            "9:45 PM",
+            "9:15 PM"
           ],
           "also_at": [
             "Metrograph"
@@ -1285,25 +1511,14 @@
           "first_seen": "2026-10-05"
         },
         {
-          "title": "Gremlins",
-          "link": "https://www.ifccenter.com/films/gremlins",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "9:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
-          "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-          "year": "1984",
-          "rating": 7.1,
-          "first_seen": "2026-12-21"
-        },
-        {
           "title": "The History of Concrete",
           "link": "https://www.ifccenter.com/films/the-history-of-concrete",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
+            "10:40 AM",
             "4:45 PM",
-            "7:20 PM"
+            "7:25 PM",
+            "7:05 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
           "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
@@ -1311,31 +1526,12 @@
           "first_seen": "2026-10-05"
         },
         {
-          "title": "It's a Wonderful Life",
-          "link": "https://www.ifccenter.com/films/its-a-wonderful-life",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "10:30 AM",
-            "1:20 PM",
-            "4:10 PM",
-            "7:00 PM",
-            "9:45 PM"
-          ],
-          "also_at": [
-            "Nitehawk (Williamsburg)"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-          "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-          "year": "1946",
-          "rating": 8.3,
-          "first_seen": "2026-11-16"
-        },
-        {
           "title": "Josephine",
           "link": "https://www.ifccenter.com/films/josephine",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "4:40 PM"
+            "4:45 PM",
+            "4:25 PM"
           ],
           "also_at": [
             "Syndicated BK"
@@ -1347,15 +1543,32 @@
           "first_seen": "2026-11-16"
         },
         {
+          "title": "La Bola Negra",
+          "link": "https://www.ifccenter.com/films/la-bola-negra",
+          "date_str": "Dec 28",
+          "showtimes": [
+            "10:45 AM",
+            "11:00 AM"
+          ],
+          "also_at": [
+            "Paris Theater"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg",
+          "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+          "year": "2026",
+          "rating": 8.5,
+          "first_seen": "2026-12-28"
+        },
+        {
           "title": "La Gradiva",
           "link": "https://www.ifccenter.com/films/la-gradiva",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
             "11:30 AM",
             "2:45 PM",
             "6:00 PM",
-            "9:25 PM",
-            "9:15 PM"
+            "9:15 PM",
+            "8:55 PM"
           ],
           "also_at": [
             "Film at Lincoln Center"
@@ -1366,37 +1579,12 @@
           "first_seen": "2026-12-07"
         },
         {
-          "title": "Let's Keep This Conversation to a Minimum",
-          "link": "https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimum",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "10:50 AM"
-          ],
-          "first_seen": "2026-10-26"
-        },
-        {
-          "title": "The Muppet Christmas Carol",
-          "link": "https://www.ifccenter.com/films/the-muppet-christmas-carol",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "10:35 AM"
-          ],
-          "also_at": [
-            "Metrograph",
-            "Syndicated BK"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-          "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
-          "year": "1992",
-          "rating": 7.5,
-          "first_seen": "2026-12-14"
-        },
-        {
           "title": "Naza",
           "link": "https://www.ifccenter.com/films/naza",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "12:35 PM"
+            "12:40 PM",
+            "2:25 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
           "overview": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
@@ -1407,12 +1595,10 @@
         {
           "title": "Nuisance Bear",
           "link": "https://www.ifccenter.com/films/nuisance-bear",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "2:35 PM",
-            "9:40 PM",
-            "9:35 PM",
-            "9:25 PM"
+            "2:40 PM",
+            "9:40 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/An1QdmHWNxX2V03kq3akOCid69r.jpg",
           "overview": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
@@ -1420,31 +1606,18 @@
           "first_seen": "2026-11-16"
         },
         {
-          "title": "Possible Love",
-          "link": "https://www.ifccenter.com/films/possible-love",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "10:45 AM"
-          ],
-          "also_at": [
-            "Paris Theater"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-          "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-          "year": "2026",
-          "first_seen": "2026-11-16"
-        },
-        {
           "title": "Rose",
           "link": "https://www.ifccenter.com/films/rose",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "10:40 AM",
-            "2:40 PM",
-            "4:55 PM",
-            "7:15 PM",
-            "12:25 PM",
-            "9:40 PM"
+            "10:50 AM",
+            "1:00 PM",
+            "3:15 PM",
+            "5:30 PM",
+            "7:40 PM",
+            "9:50 PM",
+            "9:25 PM",
+            "7:35 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
           "overview": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
@@ -1453,30 +1626,20 @@
           "first_seen": "2026-11-23"
         },
         {
-          "title": "Coward",
-          "link": "https://www.ifccenter.com/films/coward",
-          "date_str": "Dec 25",
+          "title": "Possible Love",
+          "link": "https://www.ifccenter.com/films/possible-love",
+          "date_str": "Dec 29",
           "showtimes": [
-            "12:50 PM",
-            "3:45 PM",
-            "6:40 PM",
-            "9:35 PM"
+            "10:45 AM",
+            "11:00 AM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
-          "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+          "also_at": [
+            "Paris Theater"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+          "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
           "year": "2026",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Look Back",
-          "link": "https://www.ifccenter.com/films/look-back",
-          "date_str": "Dec 30",
-          "poster": "https://image.tmdb.org/t/p/w300/4f2EcNkp1Mvp9wE5w7HKxcmACWg.jpg",
-          "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-          "year": "2024",
-          "rating": 8.2,
-          "first_seen": "2026-12-14"
+          "first_seen": "2026-11-16"
         }
       ]
     },
@@ -1486,7 +1649,7 @@
         {
           "title": "All of a Sudden",
           "link": "https://www.filmlinc.org/films/all-of-a-sudden/",
-          "date_str": "Dec 22",
+          "date_str": "Dec 29",
           "showtimes": [
             "12:15 PM",
             "4:00 PM",
@@ -1503,6 +1666,32 @@
           "first_seen": "2026-10-05"
         },
         {
+          "title": "Big Trouble in Little China",
+          "link": "https://www.filmlinc.org/films/big-trouble-in-little-china/",
+          "date_str": "Jan 14",
+          "showtimes": [
+            "8:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/gI2Qs1yTTj3NcESJyttCkbmJ4k9.jpg",
+          "overview": "Truck driver Jack Burton gets embroiled in a supernatural battle when his best friend Wang Chi's green-eyed fiancée is kidnapped by henchmen of the sorcerer Lo Pan, who must marry a girl with green eyes in order to return to the human realm.",
+          "year": "1986",
+          "rating": 7.2,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Charulata",
+          "link": "https://www.filmlinc.org/films/charulata/",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "3:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/ei2YaCcnUBudyc6BQSc6mpCSJTx.jpg",
+          "overview": "In 1870s India, Charulata is an isolated, artistically inclined woman who sees little of her busy journalist husband, Bhupati. Realizing that his wife is alienated and unhappy, he convinces his cousin, Amal, to spend time with Charulata and nourish her creative impulses. Amal is a fledgling poet himself, and he and Charulata bond over their shared love of art.",
+          "year": "1964",
+          "rating": 7.5,
+          "first_seen": "2026-12-28"
+        },
+        {
           "title": "Day in Country + La Pivellina",
           "link": "https://www.filmlinc.org/films/day-in-country-la-pivellina/",
           "date_str": "Jan 08",
@@ -1516,10 +1705,36 @@
           "first_seen": "2026-12-21"
         },
         {
+          "title": "Diciannove",
+          "link": "https://www.filmlinc.org/films/diciannove/",
+          "date_str": "Jan 14",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/4rC6hYYVUG7F8bAi9BPzhp00W5G.jpg",
+          "overview": "Leonardo, a 19-year-old student, leaves his hometown of Palermo to study economics in London. He soon grows restless and enrolls at the University of Siena to study literature before dropping out of school to study classics on his own. The following year, he travels to Turin where he meets a man who will help him on his journey of self-discovery.",
+          "year": "2025",
+          "rating": 6.0,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Dry Season",
+          "link": "https://www.filmlinc.org/films/dry-season/",
+          "date_str": "Jan 18",
+          "showtimes": [
+            "6:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/uKJ3fE5tWlmLgj8jNxqzY480DaR.jpg",
+          "overview": "Two neighboring clans and two different approaches to life. What happens when the strained relationship of two domineering fathers interferes with the love of their own children?",
+          "year": "2024",
+          "first_seen": "2026-12-28"
+        },
+        {
           "title": "Fatherland",
           "link": "https://www.filmlinc.org/films/fatherland/",
-          "date_str": "Dec 22",
+          "date_str": "Dec 29",
           "showtimes": [
+            "8:50 PM",
             "1:00 PM"
           ],
           "also_at": [
@@ -1575,6 +1790,19 @@
           "first_seen": "2026-12-21"
         },
         {
+          "title": "In the Realm of the Senses",
+          "link": "https://www.filmlinc.org/films/in-the-realm-of-the-senses/",
+          "date_str": "Jan 12",
+          "showtimes": [
+            "8:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/AiFQbgjgSXWPfbi9iIYT39iXWMW.jpg",
+          "overview": "A passionate telling of the story of Sada Abe, a woman whose affair with her master led to an obsessive and ultimately destructive sexual relationship.",
+          "year": "1976",
+          "rating": 6.6,
+          "first_seen": "2026-12-28"
+        },
+        {
           "title": "Joie de vivre",
           "link": "https://www.filmlinc.org/films/joie-de-vivre/",
           "date_str": "Jan 10",
@@ -1589,12 +1817,16 @@
         {
           "title": "La Gradiva",
           "link": "https://www.filmlinc.org/films/la-gradiva/",
-          "date_str": "Dec 22",
+          "date_str": "Dec 29",
           "showtimes": [
             "12:00 PM",
             "3:00 PM",
             "6:00 PM",
-            "9:00 PM"
+            "8:45 PM",
+            "12:15 PM",
+            "3:15 PM",
+            "6:15 PM",
+            "9:15 PM"
           ],
           "also_at": [
             "IFC Center"
@@ -1605,148 +1837,75 @@
           "first_seen": "2026-12-07"
         },
         {
-          "title": "Marnie",
-          "link": "https://www.filmlinc.org/films/marnie/",
-          "date_str": "Jan 09",
+          "title": "La belle noiseuse",
+          "link": "https://www.filmlinc.org/films/la-belle-noiseuse/",
+          "date_str": "Jan 12",
           "showtimes": [
-            "6:00 PM"
+            "4:00 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/nRRy4VO2A3Py7wiZBPz11PAlogp.jpg",
-          "overview": "Marnie is a beautiful but emotionally withdrawn thief, stealing from employers before disappearing under new identities. When her new boss, Mark Rutland, discovers her secret, his fascination turns to obsession, and he blackmails her into marriage, convinced he can cure her. But as he probes deeper into Marnie’s fractured mind, long-buried fears and compulsions begin to surface.",
-          "year": "1964",
-          "rating": 7.1,
-          "first_seen": "2026-12-21"
+          "poster": "https://image.tmdb.org/t/p/w300/n6f7I9RUdoDa9AgM9X2oAc3pk4l.jpg",
+          "overview": "The former famous painter Frenhofer lives quietly with his wife on a countryside residence in the French Provence. When the young artist Nicolas visits him with his girlfriend Marianne, Frenhofer decides to start again the work on a painting he long ago stopped: La Belle Noiseuse. And he wants Marianne as model.",
+          "year": "1991",
+          "rating": 7.3,
+          "first_seen": "2026-12-28"
         },
         {
-          "title": "Martin",
-          "link": "https://www.filmlinc.org/films/martin/",
-          "date_str": "Jan 09",
+          "title": "La notte",
+          "link": "https://www.filmlinc.org/films/la-notte/",
+          "date_str": "Jan 16",
           "showtimes": [
-            "9:00 PM"
+            "8:00 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/2UaQChRF3leBWlxYgVnUim7Conj.jpg",
-          "overview": "A young man, convinced he's a vampire, goes to live with his elderly and hostile cousin in a small Pennsylvanian town, where he tries to suppress his bloodlust.",
-          "year": "1978",
-          "rating": 6.8,
-          "first_seen": "2026-12-21"
+          "poster": "https://image.tmdb.org/t/p/w300/xkd7wPJSIC76scBRHCFZ85uOH5d.jpg",
+          "overview": "A day in the life of an unfaithful married couple and their steadily deteriorating relationship in Milan.",
+          "year": "1961",
+          "rating": 7.9,
+          "first_seen": "2026-12-28"
         },
         {
-          "title": "Melvin and Howard",
-          "link": "https://www.filmlinc.org/films/melvin-and-howard/",
-          "date_str": "Jan 08",
-          "showtimes": [
-            "6:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/23HqZIaW5Hg3yIOge4BMOdniLjo.jpg",
-          "overview": "The story of hard-luck Melvin Dummar, who claimed to have received a will naming him an heir to the fortune of Howard Hughes. Inspired by real events.",
-          "year": "1980",
-          "rating": 6.5,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Minotaur",
-          "link": "https://www.filmlinc.org/films/minotaur/",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "3:00 PM",
-            "6:00 PM",
-            "8:45 PM"
-          ],
-          "also_at": [
-            "Metrograph",
-            "BAM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/nwSYtZNc42WaqOzkMpSuZ4NElJr.jpg",
-          "overview": "For generations, village youths are stolen from their families and delivered as sacrifice to a mythical beast that dwells beneath a great palace. Theo, haunted by the loss of his love in an earlier sacrifice, sets off on a harrowing quest to the labyrinth to kill the evil bull-god.",
-          "year": "2006",
-          "rating": 4.9,
-          "first_seen": "2026-11-16"
-        },
-        {
-          "title": "Scarface",
-          "link": "https://www.filmlinc.org/films/scarface/",
-          "date_str": "Jan 11",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "also_at": [
-            "Metrograph"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
-          "overview": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall.",
-          "year": "1983",
-          "rating": 8.2,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Sex Is Comedy",
-          "link": "https://www.filmlinc.org/films/sex-is-comedy/",
-          "date_str": "Jan 09",
+          "title": "Le Franc + The Little Girl Who",
+          "link": "https://www.filmlinc.org/films/le-franc-the-little-girl-who/",
+          "date_str": "Jan 17",
           "showtimes": [
             "1:00 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/twhRxBqPbbbeUNZtvpyQl2PvNPF.jpg",
-          "overview": "A director struggles with a difficult sex scene between a young actor and actress who can't stand one another. Aided by her loyal assistant, she is hell-bent on getting the scene right without compromise.",
-          "year": "2002",
-          "rating": 5.8,
-          "first_seen": "2026-12-21"
+          "poster": "https://image.tmdb.org/t/p/w300/9OEb5uzp1iz1INOyZKL2U56EduA.jpg",
+          "overview": "A penniless, fast-thinking musician buys a lottery ticket which he glues to his back door, in hopes of eventually retrieving his instrument from his exasperating landlady. —but the ticket wins...",
+          "year": "1995",
+          "rating": 6.2,
+          "first_seen": "2026-12-28"
         },
         {
-          "title": "The Man with a Shotgun",
-          "link": "https://www.filmlinc.org/films/the-man-with-a-shotgun/",
-          "date_str": "Jan 11",
+          "title": "Les enfants",
+          "link": "https://www.filmlinc.org/films/les-enfants/",
+          "date_str": "Jan 14",
           "showtimes": [
-            "9:00 PM"
+            "2:30 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/jwpYMtkm5FFl2AXDxMxMSjfstgO.jpg",
-          "overview": "Ryoji, a wanderer, arrives in a remote mountain town, carrying a shotgun and claiming to be a hunter.  He quickly becomes embroiled in a web of trouble surrounding the town's mill.",
-          "year": "1961",
-          "rating": 6.4,
-          "first_seen": "2026-12-21"
+          "poster": "https://image.tmdb.org/t/p/w300/lXP90Vx7OcviBfbbokcaG6zVnPG.jpg",
+          "overview": "Au revoir les enfants tells a heartbreaking story of friendship and devastating loss concerning two boys living in Nazi-occupied France. At a provincial Catholic boarding school, the precocious youths enjoy true camaraderie—until a secret is revealed. Based on events from writer-director Malle’s own childhood, the film is a subtle, precisely observed tale of courage, cowardice, and tragic awakening.",
+          "year": "1987",
+          "rating": 7.5,
+          "first_seen": "2026-12-28"
         },
         {
-          "title": "Workers, Peasants",
-          "link": "https://www.filmlinc.org/films/workers-peasants/",
-          "date_str": "Jan 11",
+          "title": "Little Fugitive",
+          "link": "https://www.filmlinc.org/films/little-fugitive/",
+          "date_str": "Jan 14",
           "showtimes": [
-            "2:00 PM"
+            "7:00 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/meBXL1L4gmSuLZQD5UPUeQMfnkT.jpg",
-          "overview": "A group of men and women have been brought together after World War II, when Italy regained its national and territorial unity. They make up a primitive community which seeks to erase not only the distress created by the war but also the hardships of life, and look to protect themselves from violence, misery and fear. Amid the ruins of this post-war period, these men and women build a new rapport between themselves, between sexes, between generations, between social and geographical origins, between political camps.",
-          "year": "2001",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Youth (Spring)",
-          "link": "https://www.filmlinc.org/films/youth-spring/",
-          "date_str": "Jan 10",
-          "showtimes": [
-            "8:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/oZZq2blRHyWsh1Eqk4Ir1KRc70q.jpg",
-          "overview": "This film was shot between 2014 and 2019 in the town of Zhili, a district of Huzhou City in Zhejiang province, China. Zhili is home to over 18,000 privately-run workshops producing children's clothes, mostly for the domestic market, but some also for export. The workshops employ around 300,000 migrant workers, chiefly from the rural provinces of Yunnan, Guizhou, Anhui, Jiangxi, Henan and Jiangsu.",
-          "year": "2023",
-          "rating": 6.9,
-          "first_seen": "2026-12-21"
+          "poster": "https://image.tmdb.org/t/p/w300/bb1zkuqfxGT8xSJu3mVYIT5xO4u.jpg",
+          "overview": "After a prank makes Joey Norton believe he killed his older brother, he runs away from home and spends the day at Coney Island while his brother tries to find him before their mother gets home.",
+          "year": "1953",
+          "rating": 7.0,
+          "first_seen": "2026-12-28"
         }
       ]
     },
     "Anthology Film Archives": {
       "url": "https://anthologyfilmarchives.org/film_screenings/calendar",
       "events": [
-        {
-          "title": "REMINISCENCES OF A JOURNEY TO LITHUANIA",
-          "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/vnnVqci7fGZFDXBLnxP9nHUCI2m.jpg",
-          "overview": "Jonas Mekas weaves an elegiac diary film from his 1971–72 return to Lithuania, chronicling a visit to his birthplace of Semeniškiai after decades in exile. Blending personal memory with documentary observation, the film becomes both a portrait of homecoming and a meditation on displacement, family, and the passage of time.",
-          "year": "1972",
-          "rating": 6.9,
-          "first_seen": "2026-12-14"
-        },
         {
           "title": "GEORGES MÉLIÈS, PROGRAM #1",
           "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027",
@@ -1965,6 +2124,19 @@
           "year": "1976",
           "rating": 6.9,
           "first_seen": "2026-12-21"
+        },
+        {
+          "title": "CANDYMAN",
+          "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027",
+          "date_str": "Jan 09",
+          "showtimes": [
+            "8:45 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/jQtgkgDZE7egMq532sOt83DnT83.jpg",
+          "overview": "The Candyman, a murderous soul with a hook for a hand, is accidentally summoned to reality by a skeptic grad student researching the monster's myth.",
+          "year": "1992",
+          "rating": 6.7,
+          "first_seen": "2026-12-28"
         }
       ]
     },
@@ -1972,13 +2144,20 @@
       "url": "https://movingimage.org/whats-on/screenings-and-series/",
       "events": [
         {
-          "title": "The Muppet Christmas Carol: The Uncut Version",
-          "link": "https://movingimage.org/event/the-muppet-christmas-carol-the-uncut-version/2026-12-26/",
-          "date_str": "Dec 26",
+          "title": "E.T. the Extra-Terrestrial",
+          "link": "https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-28/",
+          "date_str": "Dec 28",
           "showtimes": [
-            "12:30 PM"
+            "12:00 PM"
           ],
-          "first_seen": "2026-11-16"
+          "also_at": [
+            "Paris Theater"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+          "overview": "An alien is left behind on Earth and saved by the 10-year-old Elliott who decides to keep him hidden in his home. While a task force hunts for the extra-terrestrial, Elliott, his brother, and his little sister Gertie form an emotional bond with their new friend, and try to help him find his way home.",
+          "year": "1982",
+          "rating": 7.5,
+          "first_seen": "2026-12-28"
         },
         {
           "title": "The Great Muppet Caper",
@@ -1994,59 +2173,30 @@
           "first_seen": "2026-12-14"
         },
         {
-          "title": "Return to Oz",
-          "link": "https://movingimage.org/event/return-to-oz/",
-          "date_str": "Dec 26",
+          "title": "Clue: the Movie",
+          "link": "https://movingimage.org/event/clue-the-movie/",
+          "date_str": "Dec 29",
           "showtimes": [
-            "3:00 PM"
+            "12:30 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/dyMwaXA9nVhPiA5wYHsvfUAnbaB.jpg",
-          "overview": "Dorothy, saved from a psychiatric experiment by a mysterious girl, finds herself back in the land of her dreams, and makes delightful new friends, and dangerous new enemies.",
+          "poster": "https://image.tmdb.org/t/p/w300/aRxbYOYHS8T73nzR8hsLousoplR.jpg",
+          "overview": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises.",
           "year": "1985",
-          "rating": 6.7,
-          "first_seen": "2026-12-07"
+          "rating": 7.2,
+          "first_seen": "2026-12-14"
         },
         {
-          "title": "Eyes Wide Shut",
-          "link": "https://movingimage.org/event/eyes-wide-shut-2026/2026-12-26/",
-          "date_str": "Dec 26",
+          "title": "Ferris Bueller's Day Off",
+          "link": "https://movingimage.org/event/ferris-buellers-day-off/",
+          "date_str": "Dec 29",
           "showtimes": [
-            "6:00 PM"
+            "2:30 PM"
           ],
-          "also_at": [
-            "Metrograph"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
-          "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
-          "year": "1999",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Spartacus",
-          "link": "https://movingimage.org/event/spartacus/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "3:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/xLPpQlFWE12cbqNJQ5Vf4eJU8ij.jpg",
-          "overview": "The rebellious Thracian Spartacus, born and raised a slave, is sold to Gladiator trainer Batiatus. After weeks of being trained to kill for the arena, Spartacus turns on his owners and leads the other slaves in rebellion. As the rebels move from town to town, their numbers swell as escaped slaves join their ranks. Under the leadership of Spartacus, they make their way to southern Italy, where they will cross the sea and return to their homes.",
-          "year": "1960",
-          "rating": 7.5,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "The Four Horsemen of the Apocalypse",
-          "link": "https://movingimage.org/event/the-four-horsemen-of-the-apocalypse-2026/",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "12:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/262nYFe45BxX22M9TPhB4BwEqby.jpg",
-          "overview": "Set in the years before and during World War I, this epic tale tells the story of a rich Argentine family, one of its two descending branches being half of French heritage, the other being half German. Following the death of the family patriarch, the man's two daughters and their families resettle to France and Germany, respectively. In time the Great War breaks out, putting members of the family on opposing sides.",
-          "year": "1921",
-          "rating": 6.6,
-          "first_seen": "2026-12-21"
+          "poster": "https://image.tmdb.org/t/p/w300/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg",
+          "overview": "After high school slacker Ferris Bueller successfully fakes an illness in order to skip school for the day, he goes on a series of adventures throughout Chicago with his girlfriend Sloane and best friend Cameron, all the while trying to outwit his wily school principal and fed-up sister.",
+          "year": "1986",
+          "rating": 7.6,
+          "first_seen": "2026-12-14"
         },
         {
           "title": "The Pirate",
@@ -2075,30 +2225,17 @@
           "first_seen": "2026-12-21"
         },
         {
-          "title": "Clue: the Movie",
-          "link": "https://movingimage.org/event/clue-the-movie/",
-          "date_str": "Dec 29",
+          "title": "The Bad and the Beautiful",
+          "link": "https://movingimage.org/event/the-bad-and-the-beautiful/",
+          "date_str": "Jan 03",
           "showtimes": [
-            "12:30 PM"
+            "3:00 PM"
           ],
-          "poster": "https://image.tmdb.org/t/p/w300/aRxbYOYHS8T73nzR8hsLousoplR.jpg",
-          "overview": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises.",
-          "year": "1985",
-          "rating": 7.2,
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "Ferris Bueller's Day Off",
-          "link": "https://movingimage.org/event/ferris-buellers-day-off/",
-          "date_str": "Dec 29",
-          "showtimes": [
-            "2:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg",
-          "overview": "After high school slacker Ferris Bueller successfully fakes an illness in order to skip school for the day, he goes on a series of adventures throughout Chicago with his girlfriend Sloane and best friend Cameron, all the while trying to outwit his wily school principal and fed-up sister.",
-          "year": "1986",
-          "rating": 7.6,
-          "first_seen": "2026-12-14"
+          "poster": "https://image.tmdb.org/t/p/w300/ajAXzTiPkL7JxeCRw5lQBqrKNGx.jpg",
+          "overview": "Told in flashback form, the film traces the rise and fall of a tough, ambitious Hollywood producer, Jonathan Shields, as seen through the eyes of various acquaintances, including a writer, James Lee Bartlow; a star, Georgia Lorrison; and a director, Fred Amiel. He is a hard-driving, ambitious man who ruthlessly uses everyone on the way to becoming one of Hollywood's top movie makers.",
+          "year": "1952",
+          "rating": 7.3,
+          "first_seen": "2026-12-28"
         },
         {
           "title": "The Red Shoes",
@@ -2165,218 +2302,54 @@
           "overview": "In the late 1990s, a family of six settles into their new home on Vancouver Island, as internal dynamics are slowly revealed through the experiences of the youngest child, Sasha. Their fresh start is interrupted by the increasingly dangerous behavior of Jeremy, the family's oldest child.",
           "year": "2026",
           "first_seen": "2026-12-21"
+        },
+        {
+          "title": "Artificial",
+          "link": "https://movingimage.org/event/artificial/",
+          "date_str": "Jan 09",
+          "showtimes": [
+            "12:00 PM"
+          ],
+          "also_at": [
+            "BAM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/wnUAcUrMRGPPZUDroLeZhSjLkuu.jpg",
+          "overview": "David, a robotic boy—the first of his kind programmed to love—is adopted as a test case by a Cybertronics employee and his wife. Though he gradually becomes their child, a series of unexpected circumstances make this life impossible for David.",
+          "year": "2001",
+          "rating": 7.1,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Broken Vein (Spasmeni Fleva)",
+          "link": "https://movingimage.org/event/broken-vein/",
+          "date_str": "Jan 10",
+          "showtimes": [
+            "3:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/kCQ0lU1xShRaajnTncPIYi0qOr1.jpg",
+          "overview": "Thomas Alexopoulos is a businessman drowning in debt, watching the walls close in around him. Cornered by a threatening loan shark and with only a few days left to save his home, he sets a seemingly flawless plan in motion.",
+          "year": "2025",
+          "rating": 7.7,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Jason X",
+          "link": "https://movingimage.org/event/jason-x/",
+          "date_str": "Jan 15",
+          "showtimes": [
+            "7:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/ggOND0hfoE0f3K857joSzEeIchb.jpg",
+          "overview": "In the year 2455, Old Earth is now a contaminated planet abandoned for centuries -- a brown world of violent storms, toxic landmasses and poisonous seas. Yet humans have returned to the deadly place that they once fled, not to live, but to research the ancient, rusting artifacts of the long-gone civilizations. But it's not the harmful environment that could prove fatal to the intrepid, young explorers who have just landed on Old Earth. For them, it's Friday the 13th, and Jason lives!",
+          "year": "2001",
+          "rating": 4.9,
+          "first_seen": "2026-12-28"
         }
       ]
     },
     "MoMA": {
       "url": "https://www.moma.org/calendar/film",
       "events": [
-        {
-          "title": "Chris Marker: Five Short Films",
-          "link": "https://www.moma.org/calendar/events/11915",
-          "date_str": "Mon, Dec 21",
-          "showtimes": [
-            "4:00 PM"
-          ],
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "Le Joli Mai (The Lovely Month of May)",
-          "link": "https://www.moma.org/calendar/events/11916",
-          "date_str": "Mon, Dec 21",
-          "showtimes": [
-            "6:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/6IzgPTaENPpg3b7wexti3RmMBK0.jpg",
-          "overview": "Candid interviews of ordinary people on the meaning of happiness, an often amorphous and inarticulable notion that evokes more basic and fundamentally egalitarian ideals of self-betterment, prosperity, tolerance, economic opportunity, and freedom.",
-          "year": "1963",
-          "rating": 8.0,
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "Mr. Bug Goes to Town",
-          "link": "https://www.moma.org/calendar/events/12020",
-          "date_str": "Mon, Dec 21",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/bn31RqXDmU12Gh0EwJrRkgs1GfI.jpg",
-          "overview": "The happy tranquility of Bugville is shattered when the populace learns that a colossal skyscraper is to be built over their tiny town.",
-          "year": "1941",
-          "rating": 6.3,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Manon",
-          "link": "https://www.moma.org/calendar/events/11918",
-          "date_str": "Tue, Dec 22",
-          "showtimes": [
-            "4:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/xBnz0NP8mHnIlSLzeT7hOBM7a0Y.jpg",
-          "overview": "Port of Marseille, France, recently liberated from the German yoke. Caught as stowaways aboard a ship, Manon, a young woman who was accused of collaborating with the Nazis, and Robert, a freedom fighter who saved her from reprisals, tell the captain about the many challenges they have had to face in order to survive.",
-          "year": "1949",
-          "rating": 6.8,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Don Quichotte (Don Quixote)",
-          "link": "https://www.moma.org/calendar/events/11917",
-          "date_str": "Tue, Dec 22",
-          "showtimes": [
-            "6:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/4o4zw2c9sfHvszIb5xpuFagnouR.jpg",
-          "overview": "Toby, a cynical film director finds himself trapped in the outrageous delusions of an old Spanish shoe-maker who believes himself to be Don Quixote. In the course of their comic and increasingly surreal adventures, Toby is forced to confront the tragic repercussions of a film he made in his idealistic youth.",
-          "year": "2018",
-          "rating": 6.7,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "A Bug's Life",
-          "link": "https://www.moma.org/calendar/events/12021",
-          "date_str": "Tue, Dec 22",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
-          "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
-          "year": "1998",
-          "rating": 7.0,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "It's Alive! Faith and John Hubley, Caroline and Frank Mouris",
-          "link": "https://www.moma.org/calendar/events/12033",
-          "date_str": "Wed, Dec 23",
-          "showtimes": [
-            "1:00 PM"
-          ],
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Vingt-quatre heures de la vie d'un clown (24 Hours in the Life of a Clown)",
-          "link": "https://www.moma.org/calendar/events/11913",
-          "date_str": "Wed, Dec 23",
-          "showtimes": [
-            "4:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/ahDZoylb6NSahvvtAwhbdlfxixj.jpg",
-          "overview": "The movie follows the clock round as music hall clown Beby takes off his make up, goes home for a meal, looks at photos and goes to bed to rise, spend a day in the village and perform with his new partner.",
-          "year": "1946",
-          "rating": 6.2,
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "Monsters, Inc",
-          "link": "https://www.moma.org/calendar/events/12022",
-          "date_str": "Wed, Dec 23",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
-          "overview": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
-          "year": "2001",
-          "rating": 7.9,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "The Sand Castle",
-          "link": "https://www.moma.org/calendar/events/11967",
-          "date_str": "Thu, Dec 24",
-          "showtimes": [
-            "1:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/paesE1W2WFqJEBNMFUszFVcuDsW.jpg",
-          "overview": "Stranded on a deserted island, a family of four scavenges for survival as their past unravels, sending them into a downward spiral of painful events.",
-          "year": "2024",
-          "rating": 5.7,
-          "first_seen": "2026-12-14"
-        },
-        {
-          "title": "Lola Montès",
-          "link": "https://www.moma.org/calendar/events/11910",
-          "date_str": "Thu, Dec 24",
-          "showtimes": [
-            "1:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/ycePcddfSvqaalyPxMvFYT5D8wV.jpg",
-          "overview": "Lola Montes, previously a great adventuress, is reduced to being the attraction of a circus after having been the lover of various important men.",
-          "year": "1955",
-          "rating": 6.9,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Soleil éteint",
-          "link": "https://www.moma.org/calendar/events/11919",
-          "date_str": "Sat, Dec 26",
-          "showtimes": [
-            "1:30 PM"
-          ],
-          "overview": "The portrait of three young French people - a teenager, a young man and a young woman - wondering about leaving Algeria.",
-          "year": "1958",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "La Dénonciation (The Immoral Moment)",
-          "link": "https://www.moma.org/calendar/events/11920",
-          "date_str": "Sat, Dec 26",
-          "showtimes": [
-            "4:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/kdSzxENMH034tWTFWpiU4KqgOUK.jpg",
-          "overview": "Michel Jussieu, a film producer, returns one morning to the cabaret where he forgot his sweater. He discovers the corpse of an extreme right-wing journalist, but immediately he is knocked out. He wakes up in the police station ...",
-          "year": "1962",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed)",
-          "link": "https://www.moma.org/calendar/events/12023",
-          "date_str": "Sat, Dec 26",
-          "showtimes": [
-            "6:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/c3OKMlt9QxpPeSfpyViqYkYFvUz.jpg",
-          "overview": "Taken from The Arabian Nights, a wicked sorcerer and the beautiful prince Achmed battle one against the other during a series of wondrous adventures.",
-          "year": "1926",
-          "rating": 7.5,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Jean-Luc Godard's Vivre sa vie and Two French New Wave Shorts",
-          "link": "https://www.moma.org/calendar/events/11903",
-          "date_str": "Sat, Dec 26",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Raggedy Ann & Andy: A Musical Adventure",
-          "link": "https://www.moma.org/calendar/events/12032",
-          "date_str": "Sun, Dec 27",
-          "showtimes": [
-            "2:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/r8hhaVZ23UpUaQ8dWl2MBxrVqWa.jpg",
-          "overview": "Raggedy Ann and Andy, along with other toys, reside in the nursery of a little girl named Marcella. During Marcella's seventh birthday, Babette, from France, is introduced as the new doll from a large package. When the lecherous Captain Contagious kidnaps Babette and escapes from the nursery, Ann and Andy must navigate the Deep Deep Woods to save her.",
-          "year": "1977",
-          "rating": 7.1,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "The Memory of Justice",
-          "link": "https://www.moma.org/calendar/events/11942",
-          "date_str": "Sun, Dec 27",
-          "showtimes": [
-            "2:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/dFlC9K4buNbUJZRkuDipe5NcCBf.jpg",
-          "overview": "This exceptional, disturbing, and thought-provoking two-part documentary compares the atrocities committed by the Nazis as revealed during the Nuremberg trials to those committed by the French in Algeria and those done by the Americans in Vietnam. The four-hour epic questions the right of any country to pass self-righteous moral judgements upon the actions of another country.",
-          "year": "1976",
-          "rating": 6.8,
-          "first_seen": "2026-12-21"
-        },
         {
           "title": "François Reichenbach, Pioneer of the French New Wave",
           "link": "https://www.moma.org/calendar/events/11914",
@@ -2393,6 +2366,19 @@
           "showtimes": [
             "4:30 PM"
           ],
+          "first_seen": "2026-12-14"
+        },
+        {
+          "title": "Le Joli Mai (The Lovely Month of May)",
+          "link": "https://www.moma.org/calendar/events/11916",
+          "date_str": "Mon, Dec 28",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/6IzgPTaENPpg3b7wexti3RmMBK0.jpg",
+          "overview": "Candid interviews of ordinary people on the meaning of happiness, an often amorphous and inarticulable notion that evokes more basic and fundamentally egalitarian ideals of self-betterment, prosperity, tolerance, economic opportunity, and freedom.",
+          "year": "1963",
+          "rating": 8.0,
           "first_seen": "2026-12-14"
         },
         {
@@ -2434,6 +2420,19 @@
           "first_seen": "2026-12-14"
         },
         {
+          "title": "Raggedy Ann & Andy: A Musical Adventure",
+          "link": "https://www.moma.org/calendar/events/12032",
+          "date_str": "Wed, Dec 30",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/r8hhaVZ23UpUaQ8dWl2MBxrVqWa.jpg",
+          "overview": "Raggedy Ann and Andy, along with other toys, reside in the nursery of a little girl named Marcella. During Marcella's seventh birthday, Babette, from France, is introduced as the new doll from a large package. When the lecherous Captain Contagious kidnaps Babette and escapes from the nursery, Ann and Andy must navigate the Deep Deep Woods to save her.",
+          "year": "1977",
+          "rating": 7.1,
+          "first_seen": "2026-12-21"
+        },
+        {
           "title": "Corpse Bride",
           "link": "https://www.moma.org/calendar/events/12040",
           "date_str": "Wed, Dec 30",
@@ -2444,6 +2443,38 @@
           "overview": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
           "year": "2005",
           "rating": 7.6,
+          "first_seen": "2026-12-21"
+        },
+        {
+          "title": "La Dénonciation (The Immoral Moment)",
+          "link": "https://www.moma.org/calendar/events/11920",
+          "date_str": "Wed, Dec 30",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/kdSzxENMH034tWTFWpiU4KqgOUK.jpg",
+          "overview": "Michel Jussieu, a film producer, returns one morning to the cabaret where he forgot his sweater. He discovers the corpse of an extreme right-wing journalist, but immediately he is knocked out. He wakes up in the police station ...",
+          "year": "1962",
+          "first_seen": "2026-12-21"
+        },
+        {
+          "title": "Soleil éteint",
+          "link": "https://www.moma.org/calendar/events/11919",
+          "date_str": "Wed, Dec 30",
+          "showtimes": [
+            "7:30 PM"
+          ],
+          "overview": "The portrait of three young French people - a teenager, a young man and a young woman - wondering about leaving Algeria.",
+          "year": "1958",
+          "first_seen": "2026-12-21"
+        },
+        {
+          "title": "It's Alive! Faith and John Hubley, Caroline and Frank Mouris",
+          "link": "https://www.moma.org/calendar/events/12033",
+          "date_str": "Thu, Dec 31",
+          "showtimes": [
+            "1:00 PM"
+          ],
           "first_seen": "2026-12-21"
         },
         {
@@ -2460,35 +2491,6 @@
     "Nitehawk (Williamsburg)": {
       "url": "https://nitehawkcinema.com/williamsburg/",
       "events": [
-        {
-          "title": "It's a Wonderful Life",
-          "link": "https://nitehawkcinema.com/movies/its-a-wonderful-life/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "11:00 AM"
-          ],
-          "also_at": [
-            "IFC Center"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-          "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-          "year": "1946",
-          "rating": 8.3,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Jingle All the Way",
-          "link": "https://nitehawkcinema.com/movies/jingle-all-the-way/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "11:15 AM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/vhdLrQ3P2JxlxsTREUsr2nbtnjS.jpg",
-          "overview": "Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
-          "year": "1996",
-          "rating": 6.1,
-          "first_seen": "2026-12-07"
-        },
         {
           "title": "Home Alone 2: Lost in New York",
           "link": "https://nitehawkcinema.com/movies/home-alone-2-lost-in-new-york/",
@@ -2508,32 +2510,6 @@
       "url": "https://nitehawkcinema.com/prospectpark/",
       "events": [
         {
-          "title": "The Holiday",
-          "link": "https://nitehawkcinema.com/movies/the-holiday/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "11:30 AM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
-          "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
-          "year": "2006",
-          "rating": 7.1,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "A Christmas Story",
-          "link": "https://nitehawkcinema.com/movies/a-christmas-story/",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "12:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
-          "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s.",
-          "year": "1983",
-          "rating": 7.2,
-          "first_seen": "2026-12-07"
-        },
-        {
           "title": "The Shining",
           "link": "https://nitehawkcinema.com/movies/the-shining-1980/",
           "date_str": "Dec 31",
@@ -2551,45 +2527,15 @@
         }
       ]
     },
-    "Spectacle Theater": {
-      "url": "https://www.spectacletheater.com/",
-      "events": [
-        {
-          "title": "PSYCHOTIC HOLIDAYS: TWO MORE FROM PASSERI",
-          "link": "https://www.spectacletheater.com/psychotic-holidays-two-more-from-passeri/",
-          "date_str": "Dec 21",
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "ISTVÁN SZŐTS, FROM CRADLE TO COFFIN",
-          "link": "https://www.spectacletheater.com/szots/",
-          "date_str": "Dec 21",
-          "first_seen": "2026-12-07"
-        }
-      ]
-    },
     "Syndicated BK": {
       "url": "https://syndicatedbk.com/",
       "events": [
         {
-          "title": "Ken Russell's The Devils",
-          "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-          "date_str": "Tuesday 22, December",
-          "showtimes": [
-            "6:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
-          "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
-          "year": "1971",
-          "rating": 7.5,
-          "first_seen": "2026-10-26"
-        },
-        {
           "title": "Club Kid",
           "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-          "date_str": "Tuesday 22, December",
+          "date_str": "Tuesday 29, December",
           "showtimes": [
-            "9:10 PM"
+            "6:15 PM"
           ],
           "also_at": [
             "BAM"
@@ -2600,57 +2546,24 @@
           "first_seen": "2026-12-07"
         },
         {
-          "title": "The Muppet Christmas Carol",
+          "title": "Ken Russell's The Devils",
           "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-          "date_str": "Wednesday 23, December",
+          "date_str": "Tuesday 29, December",
           "showtimes": [
-            "6:00 PM"
+            "9:00 PM"
           ],
-          "also_at": [
-            "Metrograph",
-            "IFC Center"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-          "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
-          "year": "1992",
+          "poster": "https://image.tmdb.org/t/p/w300/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+          "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
+          "year": "1971",
           "rating": 7.5,
-          "first_seen": "2026-11-23"
-        },
-        {
-          "title": "Little Women (1994)",
-          "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-          "date_str": "Wednesday 23, December",
-          "showtimes": [
-            "8:10 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
-          "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
-          "year": "1994",
-          "rating": 7.3,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Apartment",
-          "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-          "date_str": "Sunday 27, December",
-          "showtimes": [
-            "3:30 PM"
-          ],
-          "also_at": [
-            "Museum of the Moving Image"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
-          "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve.",
-          "year": "1960",
-          "rating": 8.2,
-          "first_seen": "2026-12-07"
+          "first_seen": "2026-10-26"
         },
         {
           "title": "Josephine",
           "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-          "date_str": "Sunday 27, December",
+          "date_str": "Wednesday 30, December",
           "showtimes": [
-            "6:25 PM"
+            "6:00 PM"
           ],
           "also_at": [
             "IFC Center"
@@ -2678,6 +2591,22 @@
           "first_seen": "2026-12-14"
         },
         {
+          "title": "The Apartment",
+          "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+          "date_str": "Thursday 31, December",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "also_at": [
+            "Museum of the Moving Image"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+          "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve.",
+          "year": "1960",
+          "rating": 8.2,
+          "first_seen": "2026-12-07"
+        },
+        {
           "title": "When Harry Met Sally...",
           "link": "https://ticketing.useast.veezi.com/sessions/?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
           "date_str": "Thursday 31, December",
@@ -2698,9 +2627,12 @@
         {
           "title": "La Bola Negra",
           "link": "https://www.paristheaternyc.com/film/la-bola-negra-paris",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "6:30 PM"
+            "9:55 PM"
+          ],
+          "also_at": [
+            "IFC Center"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg",
           "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
@@ -2711,9 +2643,9 @@
         {
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "link": "https://www.paristheaternyc.com/film/the-further-mis-adventures-of-cliff-booth-paris",
-          "date_str": "Dec 21",
+          "date_str": "Dec 30",
           "showtimes": [
-            "11:15 AM"
+            "3:00 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
           "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
@@ -2723,9 +2655,9 @@
         {
           "title": "Ray Gunn",
           "link": "https://www.paristheaternyc.com/film/ray-gunn-paris",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "10:05 PM"
+            "3:30 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
           "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
@@ -2735,9 +2667,9 @@
         {
           "title": "Possible Love",
           "link": "https://www.paristheaternyc.com/film/possible-love-paris",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "2:30 PM"
+            "11:50 AM"
           ],
           "also_at": [
             "IFC Center"
@@ -2746,87 +2678,6 @@
           "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
           "year": "2026",
           "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Carol",
-          "link": "https://www.paristheaternyc.com/film/carol-paris",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "7:00 PM"
-          ],
-          "also_at": [
-            "Metrograph"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
-          "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
-          "year": "2015",
-          "rating": 7.5,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "The Girl with the Dragon Tattoo",
-          "link": "https://www.paristheaternyc.com/film/the-girl-with-the-dragon-tattoo-paris",
-          "date_str": "Dec 23",
-          "showtimes": [
-            "6:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
-          "overview": "Disgraced journalist Mikael Blomkvist investigates the disappearance of a weary patriarch's niece from 40 years ago. He is aided by the pierced, tattooed, punk computer hacker named Lisbeth Salander. As they work together in the investigation, Blomkvist and Salander uncover immense corruption beyond anything they have ever imagined.",
-          "year": "2011",
-          "rating": 7.4,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Beau Travail",
-          "link": "https://www.paristheaternyc.com/film/beau-travail-paris",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "3:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/m3FaQ55Ywk0oUBDrBVarHOcXZw6.jpg",
-          "overview": "Foreign Legion officer Galoup recalls his once glorious life, training troops in the Gulf of Djibouti. His existence there was happy, strict and regimented, until the arrival of a promising young recruit, Sentain, plants the seeds of jealousy in Galoup's mind.",
-          "year": "2000",
-          "rating": 7.2,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Princess Mononoke",
-          "link": "https://www.paristheaternyc.com/film/princess-mononoke-paris",
-          "date_str": "Dec 26",
-          "showtimes": [
-            "12:30 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
-          "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
-          "year": "1997",
-          "rating": 8.3,
-          "first_seen": "2026-12-21"
-        },
-        {
-          "title": "Metropolis",
-          "link": "https://www.paristheaternyc.com/film/metropolis-paris",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "11:30 AM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
-          "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
-          "year": "1927",
-          "rating": 8.1,
-          "first_seen": "2026-12-07"
-        },
-        {
-          "title": "Mank",
-          "link": "https://www.paristheaternyc.com/film/mank-paris",
-          "date_str": "Dec 27",
-          "showtimes": [
-            "3:20 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/4yzTcAtvzyZLLto4z04xobUK9el.jpg",
-          "overview": "1930s Hollywood is reevaluated through the eyes of scathing social critic and alcoholic screenwriter Herman J. Mankiewicz as he races to finish the screenplay of Citizen Kane.",
-          "year": "2020",
-          "rating": 6.7,
-          "first_seen": "2026-12-07"
         },
         {
           "title": "The Big Sleep (1946)",
@@ -2868,11 +2719,27 @@
           "first_seen": "2026-12-14"
         },
         {
+          "title": "Frankenstein: The Reborn Cut",
+          "link": "https://www.paristheaternyc.com/film/frankenstein-the-reborn-cut-paris",
+          "date_str": "Dec 31",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+          "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+          "year": "2025",
+          "rating": 7.6,
+          "first_seen": "2026-12-28"
+        },
+        {
           "title": "E.T. the Extra-Terrestrial",
           "link": "https://www.paristheaternyc.com/film/et-the-extra-terrestrial-paris",
           "date_str": "Dec 31",
           "showtimes": [
             "3:30 PM"
+          ],
+          "also_at": [
+            "Museum of the Moving Image"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
           "overview": "An alien is left behind on Earth and saved by the 10-year-old Elliott who decides to keep him hidden in his home. While a task force hunts for the extra-terrestrial, Elliott, his brother, and his little sister Gertie form an emotional bond with their new friend, and try to help him find his way home.",
@@ -2907,19 +2774,6 @@
           "first_seen": "2026-12-14"
         },
         {
-          "title": "The Wizard of Oz",
-          "link": "https://www.paristheaternyc.com/film/the-wizard-of-oz-paris",
-          "date_str": "Jan 03",
-          "showtimes": [
-            "3:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
-          "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
-          "year": "1939",
-          "rating": 7.6,
-          "first_seen": "2026-12-21"
-        },
-        {
           "title": "Panic Room",
           "link": "https://www.paristheaternyc.com/film/panic-room-paris",
           "date_str": "Jan 03",
@@ -2931,6 +2785,19 @@
           "year": "2002",
           "rating": 6.8,
           "first_seen": "2026-12-14"
+        },
+        {
+          "title": "The Wizard of Oz",
+          "link": "https://www.paristheaternyc.com/film/the-wizard-of-oz-paris",
+          "date_str": "Jan 03",
+          "showtimes": [
+            "3:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
+          "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+          "year": "1939",
+          "rating": 7.6,
+          "first_seen": "2026-12-21"
         },
         {
           "title": "The Game",
@@ -2959,19 +2826,6 @@
           "first_seen": "2026-12-21"
         },
         {
-          "title": "Fight Club",
-          "link": "https://www.paristheaternyc.com/film/fight-club-paris",
-          "date_str": "Jan 09",
-          "showtimes": [
-            "12:00 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
-          "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
-          "year": "1999",
-          "rating": 8.4,
-          "first_seen": "2026-12-21"
-        },
-        {
           "title": "The Maltese Falcon",
           "link": "https://www.paristheaternyc.com/film/the-maltese-falcon-paris",
           "date_str": "Jan 09",
@@ -2982,6 +2836,19 @@
           "overview": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
           "year": "1941",
           "rating": 7.7,
+          "first_seen": "2026-12-21"
+        },
+        {
+          "title": "Fight Club",
+          "link": "https://www.paristheaternyc.com/film/fight-club-paris",
+          "date_str": "Jan 09",
+          "showtimes": [
+            "12:00 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+          "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+          "year": "1999",
+          "rating": 8.4,
           "first_seen": "2026-12-21"
         },
         {
@@ -3009,6 +2876,54 @@
           "year": "1932",
           "rating": 7.0,
           "first_seen": "2026-12-21"
+        },
+        {
+          "title": "Miami Vice: Director's Final Cut",
+          "link": "https://www.paristheaternyc.com/film/miami-vice-directors-final-cut-paris",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "3:15 PM"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "Zodiac",
+          "link": "https://www.paristheaternyc.com/film/zodiac-paris",
+          "date_str": "Jan 16",
+          "showtimes": [
+            "11:30 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+          "overview": "Over the course of a decade, editors of the San Francisco Chronicle entice themselves in the murders of the Zodiac Killer. However, as time runs its course, interest in the case dwindles in the eyes of the professionals. The Killer stops interacting with the public. However, believing he has the answers, an amateur cartoonist from the initial sightings races against time to prevent what he believes is another murder.",
+          "year": "2007",
+          "rating": 7.5,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "The 400 Blows",
+          "link": "https://www.paristheaternyc.com/film/the-400-blows-paris",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "11:30 AM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/12PuU23kkDLvTd0nb8hMlE3oShB.jpg",
+          "overview": "For young Parisian boy Antoine Doinel, life is one difficult situation after another. Surrounded by inconsiderate adults, including his neglectful parents, Antoine spends his days with his best friend, Rene, trying to plan for a better life. When one of their schemes goes awry, Antoine ends up in trouble with the law, leading to even more conflicts with unsympathetic authority figures.",
+          "year": "1959",
+          "rating": 8.0,
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "The White Ribbon",
+          "link": "https://www.paristheaternyc.com/film/the-white-ribbon-paris",
+          "date_str": "Jan 17",
+          "showtimes": [
+            "2:30 PM"
+          ],
+          "poster": "https://image.tmdb.org/t/p/w300/rb9FNjaJ2mtDJQD3CtPHrTpT8yO.jpg",
+          "overview": "An aged tailor recalls his life as the schoolteacher of a small village in Northern Germany that was struck by a series of strange events in the year leading up to WWI.",
+          "year": "2009",
+          "rating": 7.5,
+          "first_seen": "2026-12-28"
         }
       ]
     },
@@ -3016,25 +2931,14 @@
       "url": "https://www.bam.org/film",
       "events": [
         {
-          "title": "You Can See Everything",
-          "link": "https://www.bam.org/film/2026/you-can-see-everything",
-          "date_str": "Dec 22",
-          "showtimes": [
-            "3:45 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/qhFWz1BsEMg5rcs6TAstmGQggMT.jpg",
-          "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-          "year": "2026",
-          "first_seen": "2026-10-05"
-        },
-        {
           "title": "Wild Horse Nine",
           "link": "https://www.bam.org/film/2026/wild-horse-nine",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "4:10 PM",
-            "6:40 PM",
-            "9:10 PM"
+            "4:15 PM",
+            "1:15 PM",
+            "3:15 PM",
+            "9:15 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
           "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
@@ -3044,11 +2948,11 @@
         {
           "title": "Club Kid",
           "link": "https://www.bam.org/film/2026/club-kid",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "4:15 PM",
-            "6:50 PM",
-            "9:20 PM"
+            "6:45 PM",
+            "9:15 PM",
+            "4:00 PM"
           ],
           "also_at": [
             "Syndicated BK"
@@ -3059,24 +2963,13 @@
           "first_seen": "2026-10-26"
         },
         {
-          "title": "Paper Tiger",
-          "link": "https://www.bam.org/film/2026/paper-tiger",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "4:20 PM",
-            "9:15 PM"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-          "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-          "year": "2026",
-          "first_seen": "2026-11-16"
-        },
-        {
           "title": "Elsinore",
           "link": "https://www.bam.org/film/2026/elsinore",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "6:45 PM"
+            "4:50 PM",
+            "1:00 PM",
+            "4:30 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
           "overview": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
@@ -3084,29 +2977,14 @@
           "first_seen": "2026-11-16"
         },
         {
-          "title": "Minotaur",
-          "link": "https://www.bam.org/film/2026/minotaur",
-          "date_str": "Dec 21",
-          "showtimes": [
-            "7:20 PM"
-          ],
-          "also_at": [
-            "Metrograph",
-            "Film at Lincoln Center"
-          ],
-          "poster": "https://image.tmdb.org/t/p/w300/nwSYtZNc42WaqOzkMpSuZ4NElJr.jpg",
-          "overview": "For generations, village youths are stolen from their families and delivered as sacrifice to a mythical beast that dwells beneath a great palace. Theo, haunted by the loss of his love in an earlier sacrifice, sets off on a harrowing quest to the labyrinth to kill the evil bull-god.",
-          "year": "2006",
-          "rating": 4.9,
-          "first_seen": "2026-11-16"
-        },
-        {
           "title": "All of a Sudden",
           "link": "https://www.bam.org/film/2026/all-of-a-sudden",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "7:30 PM",
-            "3:45 PM"
+            "7:15 PM",
+            "1:00 PM",
+            "5:45 PM",
+            "7:00 PM"
           ],
           "also_at": [
             "Film Forum",
@@ -3121,10 +2999,14 @@
         {
           "title": "Dune: Part Three",
           "link": "https://www.bam.org/film/2026/dune-part-three",
-          "date_str": "Dec 21",
+          "date_str": "Dec 28",
           "showtimes": [
-            "7:15 PM",
-            "4:00 PM"
+            "4:20 PM",
+            "7:30 PM",
+            "1:00 PM",
+            "6:30 PM",
+            "4:00 PM",
+            "7:15 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
           "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
@@ -3134,13 +3016,14 @@
         {
           "title": "Tender Loving Care",
           "link": "https://www.bam.org/film/2026/tender-loving-care",
-          "date_str": "Dec 24",
+          "date_str": "Dec 28",
           "showtimes": [
-            "4:20 PM",
             "6:40 PM",
             "9:10 PM",
             "1:10 PM",
             "4:00 PM",
+            "4:20 PM",
+            "6:50 PM",
             "9:30 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
@@ -3151,12 +3034,14 @@
         {
           "title": "Werwulf",
           "link": "https://www.bam.org/film/2026/werwulf",
-          "date_str": "Dec 24",
+          "date_str": "Dec 28",
           "showtimes": [
             "4:10 PM",
             "6:50 PM",
             "9:30 PM",
-            "1:20 PM"
+            "1:20 PM",
+            "6:40 PM",
+            "9:10 PM"
           ],
           "poster": "https://image.tmdb.org/t/p/w300/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
           "overview": "A harrowing tale of devotion, damnation and the devil within.",
@@ -3166,7 +3051,7 @@
         {
           "title": "The Debut",
           "link": "https://www.bam.org/film/2026/the-debut",
-          "date_str": "Dec 24",
+          "date_str": "Dec 28",
           "showtimes": [
             "4:30 PM",
             "7:00 PM",
@@ -3188,11 +3073,46 @@
             "9:15 PM",
             "1:10 PM"
           ],
+          "also_at": [
+            "Museum of the Moving Image"
+          ],
           "poster": "https://image.tmdb.org/t/p/w300/wnUAcUrMRGPPZUDroLeZhSjLkuu.jpg",
           "overview": "David, a robotic boy—the first of his kind programmed to love—is adopted as a test case by a Cybertronics employee and his wife. Though he gradually becomes their child, a series of unexpected circumstances make this life impossible for David.",
           "year": "2001",
           "rating": 7.1,
           "first_seen": "2026-12-21"
+        },
+        {
+          "title": "UFO Community Shorts, Vol. 1: Imaginary Lines",
+          "link": "https://www.bam.org/film/2027/ufo-community-shorts-vol1",
+          "date_str": "Jan 12",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "first_seen": "2026-12-28"
+        }
+      ]
+    },
+    "Maysles Documentary Center": {
+      "url": "https://www.maysles.org/calendar",
+      "events": [
+        {
+          "title": "DEAR LARA",
+          "link": "https://www.maysles.org/calendar/dear-lara",
+          "date_str": "January 6, 2027",
+          "poster": "https://image.tmdb.org/t/p/w300/grpQhtkqXrjMvx0Ay3lN0VniyR.jpg",
+          "overview": "Unveiling abuse in classical music's elite institutions — violinist Lara St. John fights for justice, exposing complicity and systemic misogyny.",
+          "year": "2026",
+          "first_seen": "2026-12-28"
+        },
+        {
+          "title": "SOUND SPRING",
+          "link": "https://www.maysles.org/calendar/sound-spring",
+          "date_str": "January 7, 2027",
+          "poster": "https://image.tmdb.org/t/p/w300/woef2rn8E8cwjbd3FlsxeKL8w4v.jpg",
+          "overview": "Out of the blue, a bourgeois family on the Sea of Japan finds an unconscious woman on the beach and decides to let her board.",
+          "year": "1980",
+          "first_seen": "2026-12-28"
         }
       ]
     }
