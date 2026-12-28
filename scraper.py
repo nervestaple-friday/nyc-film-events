@@ -238,6 +238,25 @@ def parse_date_loose(text):
     except Exception:
         return None
 
+def parse_yearless_date(text, now=None):
+    """Parse a month/day string that carries no year ("Jan 2", "Fri, Jan 1").
+
+    Picks whichever of last/this/next year lands closest to today, matching
+    parseEventDate in index.html. Appending the current year instead dates
+    every January listing seen in December a year into the past.
+    """
+    now = now or datetime.now()
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    text = (text or '').replace('\xa0', ' ').strip()
+    # No month/day means there is nothing to resolve; dateutil would otherwise
+    # fill the gaps with today's date.
+    if not re.search(r'[A-Za-z]{3}', text) or not re.search(r'\d', text):
+        return None
+    candidates = [parse_date_loose(f"{text} {y}")
+                  for y in (now.year - 1, now.year, now.year + 1)]
+    candidates = [d for d in candidates if d]
+    return min(candidates, key=lambda d: abs(d - today)) if candidates else None
+
 def make_event(venue, title, link='', date=None, date_str='', special=None, showtimes=None):
     title = clean_title(title)
     title = clean_title_for_display(title)  # strip [OV], [35mm], [DCP], etc. from all venues
@@ -401,10 +420,8 @@ def scrape_syndicated():
         if not date_h3:
             continue
         date_text = date_h3.get_text(strip=True)
-        try:
-            from dateutil import parser as dp
-            current_date = dp.parse(date_text + f" {now.year}", fuzzy=True)
-        except Exception:
+        current_date = parse_yearless_date(date_text)
+        if not current_date:
             continue
         delta = (current_date - now).days
         if not (MIN_DAYS <= delta <= MAX_DAYS):
@@ -470,7 +487,7 @@ def scrape_ifc():
                 )
                 if dm:
                     sched_date_str = dm.group(1)
-                    sched_date = parse_date_loose(sched_date_str + f" {now.year}")
+                    sched_date = parse_yearless_date(sched_date_str)
 
             sched_ul = sched.find('ul')
             if not sched_ul:
@@ -516,7 +533,7 @@ def scrape_ifc():
                     )
                     if cs_dm:
                         item_date_str = cs_dm.group(1)
-                        item_date = parse_date_loose(item_date_str + f" {now.year}")
+                        item_date = parse_yearless_date(item_date_str)
 
                 if link in film_data:
                     fd = film_data[link]
@@ -587,7 +604,7 @@ def scrape_ifc():
                 )
                 if dm:
                     date_str = dm.group(1)
-                    date = parse_date_loose(date_str + f" {now.year}")
+                    date = parse_yearless_date(date_str)
                 e = make_event('IFC Center', title, link, date=date, date_str=date_str, special=special)
                 if e:
                     events.append(e)
@@ -656,9 +673,7 @@ def scrape_film_forum():
                 raw_date = href_dates.get(href, '') or href_dates.get(link, '')
                 if raw_date and raw_date != 'Now Playing':
                     date_str = raw_date
-                    date = parse_date_loose(date_str + f" {now.year}")
-                    if date and (now - date).days > 180:
-                        date = date.replace(year=date.year + 1)
+                    date = parse_yearless_date(date_str)
                     if date:
                         date_str = date.strftime('%b %d')
                 elif raw_date == 'Now Playing':
@@ -687,10 +702,7 @@ def scrape_film_forum():
     def _ff_date(mon, day):
         """Month/day -> datetime, rolling into next year for January dates
         seen in December (and similar wraparounds)."""
-        dt = parse_date_loose(f"{mon.title()} {int(day)} {now.year}")
-        if dt and (today - dt).days > 180:
-            dt = dt.replace(year=dt.year + 1)
-        return dt
+        return parse_yearless_date(f"{mon.title()} {int(day)}")
 
     for e in events:
         if e.get('date_str') or e.get('date'):
@@ -789,7 +801,7 @@ def scrape_film_forum():
             r'October|November|December)\s+(\d{1,2})\b', text, re.IGNORECASE)
         if not dm:
             continue
-        dt = parse_date_loose(f"{dm.group(1).title()} {dm.group(2)} {now.year}")
+        dt = parse_yearless_date(f"{dm.group(1).title()} {dm.group(2)}")
         if not dt or dt < today:
             continue
         slot = upcoming[title].setdefault(dt, [])
@@ -840,7 +852,7 @@ def scrape_film_forum():
             if key in seen_sc:
                 continue
             seen_sc.add(key)
-            dt = parse_date_loose(f"{mon} {day} {now.year}")
+            dt = parse_yearless_date(f"{mon} {day}")
             if dt and dt >= today and (best is None or dt < best[0]):
                 best = (dt, hh, mm)
         if not best:
@@ -1039,7 +1051,7 @@ def scrape_nitehawk():
                     fb_date_str = ''
                     if date_m:
                         fb_date_str = date_m.group(1)
-                        fb_date = parse_date_loose(fb_date_str + f" {now.year}")
+                        fb_date = parse_yearless_date(fb_date_str)
                     if fb_date or fb_date_str:
                         e = make_event(f'Nitehawk ({location})', film_title, series_href,
                                        date=fb_date, date_str=fb_date_str, special=True)
@@ -1100,7 +1112,7 @@ def scrape_nitehawk():
                     # Fallback: use date from series page HTML parsing
                     if not date and movie_slug in slug_dates:
                         date_str = slug_dates[movie_slug]
-                        date = parse_date_loose(date_str + f" {now.year}")
+                        date = parse_yearless_date(date_str)
                     # Skip "Not Currently Showing" — no date from API or series page
                     if not start and not date:
                         continue
@@ -1111,7 +1123,7 @@ def scrape_nitehawk():
                     # Use date from series page HTML parsing
                     if movie_slug in slug_dates:
                         date_str = slug_dates[movie_slug]
-                        date = parse_date_loose(date_str + f" {now.year}")
+                        date = parse_yearless_date(date_str)
                     else:
                         # No API data and no date from series page — skip
                         continue
@@ -1310,7 +1322,7 @@ def scrape_momi():
         m = _DATE_RE.search(text) or _NEARBY_DATE_RE.search(text)
         if not m:
             return ''
-        dt = parse_date_loose(m.group(1) + f" {datetime.now().year}")
+        dt = parse_yearless_date(m.group(1))
         return dt.strftime('%b %d') if dt else ''
 
     def _parse_html(raw_html, source_label):
@@ -1369,7 +1381,7 @@ def scrape_momi():
                         showtimes.append(dt.strftime('%I:%M %p').lstrip('0'))
                 except Exception:
                     date_str = _extract_date_str(time_el.get_text(strip=True))
-                    date = parse_date_loose(date_str + f" {datetime.now().year}") if date_str else None
+                    date = parse_yearless_date(date_str) if date_str else None
             # Strip date from title text
             title = re.sub(r'(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*,?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec).*$', '', raw_title).strip()
             title = re.sub(r'\s*[—–-]\s*Presented\s+by\s+.*$', '', title).strip()
@@ -1424,7 +1436,7 @@ def scrape_momi():
                 link = f"https://movingimage.org{href}"
             else:
                 link = MOMI_URL
-            date = parse_date_loose(date_str + f" {datetime.now().year}") if date_str else None
+            date = parse_yearless_date(date_str) if date_str else None
             e = make_event('Museum of the Moving Image', title, link,
                            date=date, date_str=date_str, special=True)
             if e:
@@ -1461,7 +1473,7 @@ def scrape_momi():
                     if date_str:
                         break
             seen.add(title)
-            date = parse_date_loose(date_str + f" {datetime.now().year}") if date_str else None
+            date = parse_yearless_date(date_str) if date_str else None
             e = make_event('Museum of the Moving Image', title, link,
                            date=date, date_str=date_str, special=True)
             if e:
@@ -1622,7 +1634,7 @@ def scrape_moma():
                               r'(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s+\d{1,2})', text)
                 if dm:
                     current_date_str = dm.group(1)
-                    current_date = parse_date_loose(current_date_str + f" {now.year}")
+                    current_date = parse_yearless_date(current_date_str)
                 continue
 
             # Process event links
@@ -2104,14 +2116,14 @@ def scrape_bam():
             dm = re.search(r'Opens?\s+((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s+\d{1,2})', ct)
             if dm:
                 date_str = dm.group(1)
-                date = parse_date_loose(date_str + f" {now.year}")
+                date = parse_yearless_date(date_str)
             elif re.search(r'Now\s+Playing', ct):
                 date_str = 'Now Playing'
             else:
                 dm2 = re.search(r'((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s+\d{1,2})', ct)
                 if dm2:
                     date_str = dm2.group(1)
-                    date = parse_date_loose(date_str + f" {now.year}")
+                    date = parse_yearless_date(date_str)
 
         film_data[href] = (text, date, date_str)
 
@@ -2718,7 +2730,7 @@ def filter_by_date(events):
             # If it resolves to a past date, exclude it.
             ds = (e.get('date_str') or '').strip()
             if ds and ds != 'Now Playing':
-                fallback = parse_date_loose(ds + f" {now.year}")
+                fallback = parse_yearless_date(ds)
                 if fallback:
                     delta = (fallback.replace(hour=0, minute=0, second=0, microsecond=0) - today).days
                     if MIN_DAYS <= delta <= MAX_DAYS:
